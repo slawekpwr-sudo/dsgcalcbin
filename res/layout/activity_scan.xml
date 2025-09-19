@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:gravity="left|center" android:id="@id/activity_scan_title" android:background="@drawable/title_bg" android:padding="@dimen/x10" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/y120" android:layout_alignParentTop="true">
+        <ImageView android:id="@id/activity_scan_btn_back" android:background="@drawable/back_bg" android:layout_width="@dimen/x140" android:layout_height="@dimen/x70" android:src="@mipmap/ccdp_backward" android:layout_centerVertical="true" android:onClick="onClickBackImg" />
+        <TextView android:textSize="@dimen/y48" android:typeface="sans" android:textStyle="normal" android:textColor="@color/titleColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/connectmode_text_back" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <com.journeyapps.barcodescanner.DecoratedBarcodeView android:id="@id/dbv" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" android:layout_alignParentStart="true" app:zxing_scanner_layout="@layout/content_scan" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/linearlayout_btn" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/y100">
+        <Button android:textSize="@dimen/y48" android:textColor="#ffffffff" android:id="@id/album_bt" android:background="@drawable/custom_tb_bg_select" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/album" android:layout_weight="1.0" />
+        <Button android:textSize="@dimen/y48" android:textColor="@color/black" android:id="@id/back_bt" android:background="@drawable/custom_tb_bg_refresh_select" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/back" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

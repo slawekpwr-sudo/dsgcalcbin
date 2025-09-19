@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/um_layout_titlebar" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="52.0dip">
+        <ImageButton android:id="@id/um_landingpage_backbtn" android:background="@drawable/umeng_union_lp_back" android:layout_width="18.0dip" android:layout_height="18.0dip" android:layout_marginLeft="15.0dip" android:layout_centerVertical="true" />
+        <ImageButton android:gravity="center" android:id="@id/um_landingpage_closebtn" android:background="@drawable/umeng_union_lp_close" android:layout_width="17.0dip" android:layout_height="17.0dip" android:layout_marginLeft="20.0dip" android:layout_toRightOf="@id/um_landingpage_backbtn" android:layout_centerVertical="true" />
+        <TextView android:textSize="20.0dip" android:textColor="#ff000000" android:ellipsize="marquee" android:gravity="center" android:id="@id/um_landingpage_title" android:layout_width="200.0dip" android:layout_height="fill_parent" android:singleLine="true" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <ProgressBar android:id="@id/um_landingpage_pgbar" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="3.0dip" android:progressDrawable="@drawable/umeng_union_pgbar" style="?android:progressBarStyleHorizontal" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:id="@id/um_landingpage_error_iv" android:background="@drawable/umeng_union_error" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <WebView android:id="@id/um_landingpage_webview" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </RelativeLayout>
+</LinearLayout>

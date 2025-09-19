@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/icon_img" android:background="@android:color/transparent" android:layout_width="@dimen/icon_size" android:layout_height="@dimen/icon_size" android:layout_marginLeft="@dimen/x20" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/icon_img" android:layout_centerInParent="true">
+        <TextView android:textSize="@dimen/item_text_size" android:textColor="#ff333333" android:gravity="bottom" android:layout_gravity="center_vertical" android:id="@id/nick_name_tv" android:paddingLeft="@dimen/x18" android:layout_width="fill_parent" android:layout_height="@dimen/y90" android:text="\ 4656546446465465465465465" />
+        <TextView android:textSize="@dimen/y30" android:textColor="#aa222222" android:gravity="top" android:id="@id/state_tv" android:paddingLeft="@dimen/x18" android:paddingTop="@dimen/y10" android:layout_width="fill_parent" android:layout_height="@dimen/y90" android:text="\ 4656546446465465465465465" />
+    </LinearLayout>
+    <CheckBox android:id="@id/check" android:background="@drawable/pictures_select_icon" android:layout_width="@dimen/x80" android:layout_height="@dimen/x80" android:layout_marginRight="@dimen/x20" android:button="@null" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+</RelativeLayout>

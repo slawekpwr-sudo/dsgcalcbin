@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#f71a395a" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/app_default_topbar" />
+    <LinearLayout android:orientation="vertical" android:background="@color/backgroundColor" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.yanhua.femv2.ui.SearchEditText android:id="@id/filter_edit" style="@style/editTextStyle" />
+            <ListView android:id="@id/member_list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:divider="@color/backgroundColor" android:dividerHeight="@dimen/y1" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

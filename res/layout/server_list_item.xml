@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@color/textViewColor" android:gravity="center_vertical" android:id="@id/server_name" android:layout_width="wrap_content" android:layout_height="@dimen/item_height" android:layout_marginLeft="5.0dip" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+    <CheckBox android:id="@id/select_chechbox" android:background="@drawable/pictures_select_icon" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginRight="20.0dip" android:button="@null" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+</RelativeLayout>

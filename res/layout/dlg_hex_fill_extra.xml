@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@color/gray_light" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginBottom="10.0dip" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="5.0dip">
+        <TextView android:gravity="start|center" android:id="@id/fill_type_sel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="填充方式: " android:layout_alignBottom="@id/segmentControlView" android:layout_alignParentTop="true" android:layout_marginEnd="5.0dip" android:layout_alignParentStart="true" />
+        <cn.carbs.android.segmentcontrolview.library.SegmentControlView android:id="@id/segmentControlView" android:background="@drawable/dlg_hex_fill_extra_bg" android:padding="0.0dip" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginStart="0.0dip" android:layout_toEndOf="@id/fill_type_sel" app:scv_BackgroundNormalColor="@color/white" app:scv_BackgroundSelectedColor="@color/blueGray" app:scv_FrameColor="@color/blueGray" app:scv_FrameCornerRadius="5.0dip" app:scv_FrameWidth="1.0dip" app:scv_Gradient="true" app:scv_SegmentPaddingVertical="5.0dip" app:scv_TextArray="@array/hex_fill_type_list" app:scv_TextNormalColor="@color/blueGray" app:scv_TextSelectedColor="@color/white" app:scv_TextSize="12.0sp" />
+    </RelativeLayout>
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="40.0dip">
+        <LinearLayout android:orientation="horizontal" android:id="@id/loop_fill_layout" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <TextView android:gravity="start|center" android:id="@id/fill_text_hint" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="填充内容: " />
+            <EditText android:textSize="14.0sp" android:layout_gravity="center_vertical" android:id="@id/loop_fill_et" android:background="@drawable/reg_edit_bg_select" android:padding="3.0dip" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxWidth="500.0dip" android:hint="请输入填充内容" android:maxLines="1" android:singleLine="true" android:digits="0123456789abcdefABCDEF" android:layout_weight="1.0" />
+        </LinearLayout>
+        <RelativeLayout android:id="@id/file_fill_layout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <TextView android:gravity="start|center" android:id="@id/fill_file_hint" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="填充文件: " android:layout_alignParentStart="true" />
+            <TextView android:gravity="start|center" android:id="@id/fill_file_name" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="请选择填充文件" android:layout_toEndOf="@id/fill_file_hint" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/tv_btn_b_w" android:gravity="center" android:id="@id/file_select" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="fill_parent" android:minWidth="80.0dip" android:text="选择文件" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+    </FrameLayout>
+</LinearLayout>

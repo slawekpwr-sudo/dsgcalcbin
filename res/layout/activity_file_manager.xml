@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/app_default_topbar" />
+    <HorizontalScrollView android:id="@id/dirScrollView" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip" app:layout_constraintTop_toBottomOf="@id/title">
+        <LinearLayout android:orientation="horizontal" android:id="@id/dirList" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </HorizontalScrollView>
+    <View android:id="@id/dirListDividerLine" android:background="@color/gray" android:layout_width="fill_parent" android:layout_height="1.0dip" app:layout_constraintTop_toBottomOf="@id/dirScrollView" />
+    <ListView android:id="@id/listView" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="91.0dip" android:layout_marginBottom="82.0dip" android:paddingStart="16.0dip" android:paddingEnd="16.0dip" />
+    <View android:id="@id/bottomDividerLine" android:background="@color/gray" android:layout_width="fill_parent" android:layout_height="1.0dip" app:layout_constraintBottom_toTopOf="@id/bottomLayout" />
+    <LinearLayout android:orientation="vertical" android:id="@id/bottomLayout" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent">
+        <android.support.constraint.ConstraintLayout android:id="@id/bottomInputLayout" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="40.0dip" android:paddingStart="32.0dip" android:paddingEnd="32.0dip" app:layout_constraintTop_toBottomOf="parent">
+            <TextView android:gravity="center" android:id="@id/fileNameHint" android:padding="5.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/fileName" />
+            <EditText android:id="@id/fileNameET" android:background="@drawable/reg_edit_bg_select" android:paddingTop="2.0dip" android:paddingBottom="2.0dip" android:layout_width="300.0dip" android:layout_height="wrap_content" android:maxWidth="500.0dip" android:hint="@string/inputFileName" android:maxLines="1" android:singleLine="true" android:paddingStart="5.0dip" android:paddingEnd="5.0dip" app:layout_constraintBaseline_toBaselineOf="@id/fileNameHint" app:layout_constraintStart_toEndOf="@id/fileNameHint" />
+        </android.support.constraint.ConstraintLayout>
+        <View android:id="@id/btnDividerLine" android:background="#ff1e90ff" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <android.support.constraint.ConstraintLayout android:id="@id/bottomBtnLayout" android:layout_width="fill_parent" android:layout_height="40.0dip" app:layout_constraintTop_toBottomOf="parent">
+            <TextView android:textColor="@color/tv_btn_b_w" android:gravity="center" android:id="@id/okBtn" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_margin="5.0dip" android:minWidth="80.0dip" android:text="@string/OK" android:onClick="onOkBtn" app:layout_constraintEnd_toEndOf="parent" />
+            <TextView android:textColor="@color/tv_btn_b_w" android:gravity="center" android:id="@id/cancelBtn" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_margin="5.0dip" android:minWidth="80.0dip" android:text="@string/cancel" android:onClick="onCancelBtn" app:layout_constraintEnd_toStartOf="@id/okBtn" />
+            <TextView android:textColor="@color/tv_btn_b_w" android:gravity="center" android:id="@id/previewBtn" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_margin="5.0dip" android:minWidth="80.0dip" android:text="@string/preLevel" android:onClick="onPreviewBtn" app:layout_constraintEnd_toStartOf="@id/cancelBtn" />
+            <TextView android:textColor="@color/tv_btn_b_w" android:gravity="center" android:id="@id/newFolderBtn" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_margin="5.0dip" android:minWidth="80.0dip" android:text="@string/createDir" android:onClick="onNewFolderBtn" app:layout_constraintEnd_toStartOf="@id/previewBtn" />
+        </android.support.constraint.ConstraintLayout>
+    </LinearLayout>
+</android.support.constraint.ConstraintLayout>

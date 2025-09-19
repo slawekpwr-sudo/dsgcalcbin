@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/y48" android:textColor="#ff588cd2" android:gravity="center_vertical" android:id="@id/title_tv" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:text="@string/tip" />
+    <View android:background="#ff588cd2" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+    <TextView android:textSize="@dimen/y48" android:textColor="#ff222222" android:gravity="center" android:id="@id/tip_tv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/y200" android:text="@string/reconnectCount" />
+    <TextView android:textSize="@dimen/y48" android:textColor="#ff222222" android:gravity="center" android:id="@id/count_tv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/y200" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/y160">
+        <Button android:textSize="@dimen/y48" android:textColor="#ffffffff" android:id="@id/cancle_bt" android:background="#ff477cb3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/quitetemp" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

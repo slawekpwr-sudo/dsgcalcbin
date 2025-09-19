@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/tech_setting_layout" android:background="#ff28588a" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/app_default_topbar" />
+    <LinearLayout android:orientation="vertical" android:background="#ffededf3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="9.0">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="@dimen/y200" android:layout_marginTop="5.0dip">
+            <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <TextView android:textSize="@dimen/item_text_size" android:textColor="@color/textViewColor" android:id="@id/brandList_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="@string/goodAthandling" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+                    <GridView android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/brandList_gv" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:numColumns="4" android:layout_toLeftOf="@id/brandList_img" android:layout_toRightOf="@id/brandList_tv" />
+                    <ImageView android:layout_gravity="center" android:id="@id/brandList_img" android:layout_width="@dimen/y50" android:layout_height="@dimen/y50" android:layout_marginRight="@dimen/x10" android:src="@mipmap/next" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+                </RelativeLayout>
+                <View android:id="@id/brandList_ll" android:layout_width="fill_parent" android:layout_height="fill_parent" android:onClick="onClick" />
+            </FrameLayout>
+        </LinearLayout>
+        <View android:background="#ffededf3" android:layout_width="fill_parent" android:layout_height="2.0dip" />
+        <LinearLayout android:orientation="horizontal" android:background="@android:color/white" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="@dimen/y200">
+            <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <RelativeLayout android:focusable="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <TextView android:textSize="@dimen/item_text_size" android:textColor="@color/textViewColor" android:layout_gravity="center_vertical" android:id="@id/serveList_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="@string/projectservice" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+                    <com.yanhua.femv2.ui.CustomeGridView android:gravity="center_vertical" android:id="@id/serveList_gv" android:focusable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:numColumns="2" android:layout_toLeftOf="@id/serveList_img" android:layout_toRightOf="@id/serveList_tv" android:layout_centerInParent="true" />
+                    <ImageView android:layout_gravity="center" android:id="@id/serveList_img" android:layout_width="@dimen/y50" android:layout_height="@dimen/y50" android:layout_marginRight="@dimen/x10" android:src="@mipmap/next" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+                </RelativeLayout>
+                <View android:id="@id/serveList_ll" android:layout_width="fill_parent" android:layout_height="fill_parent" android:onClick="onClick" />
+            </FrameLayout>
+        </LinearLayout>
+        <View android:background="#ffededf3" android:layout_width="fill_parent" android:layout_height="2.0dip" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/descrip_ll" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="@dimen/y200" android:onClick="onClick" android:paddingStart="5.0dip">
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <TextView android:textSize="@dimen/item_text_size" android:textColor="@color/textViewColor" android:layout_gravity="center_vertical" android:id="@id/descrip_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x10" android:text="@string/serviceIntroduction" android:layout_alignParentLeft="true" android:layout_centerInParent="true" android:layout_marginEnd="5.0dip" />
+                <TextView android:textSize="@dimen/item_text_size" android:textColor="@color/textViewColor" android:ellipsize="end" android:id="@id/description_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" " android:lines="1" android:scrollHorizontally="true" android:layout_toLeftOf="@id/descrip_img" android:layout_toRightOf="@id/descrip_tv" android:layout_centerInParent="true" />
+                <ImageView android:layout_gravity="center" android:id="@id/descrip_img" android:layout_width="@dimen/y50" android:layout_height="@dimen/y50" android:layout_marginRight="@dimen/x10" android:src="@mipmap/next" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+            </RelativeLayout>
+        </LinearLayout>
+        <View android:background="#ffededf3" android:layout_width="fill_parent" android:layout_height="2.0dip" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/server_time_ll" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="@dimen/y200" android:onClick="onClick">
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <TextView android:textSize="@dimen/item_text_size" android:textColor="@color/textViewColor" android:id="@id/server_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="@string/onlineTime" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+                <TextView android:textSize="@dimen/item_text_size" android:textColor="@color/textViewColor" android:layout_gravity="center_vertical" android:id="@id/server_time_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/server_img" android:layout_toRightOf="@id/server_tv" android:layout_centerInParent="true" android:layout_marginStart="5.0dip" />
+                <ImageView android:layout_gravity="center" android:id="@id/server_img" android:layout_width="@dimen/y50" android:layout_height="@dimen/y50" android:layout_marginRight="@dimen/x10" android:src="@mipmap/next" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

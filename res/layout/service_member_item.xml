@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/y150"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center" android:orientation="horizontal" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="@dimen/y140">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toLeftOf="@id/deal_layout" android:layout_toRightOf="@id/icon_img" android:layout_centerInParent="true">
+            <TextView android:textSize="@dimen/y32" android:textColor="#ff333333" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/nick_name_tv" android:paddingLeft="@dimen/x28" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="13111313" android:layout_weight="1.0" />
+            <TextView android:textSize="@dimen/y30" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/user_name_tv" android:paddingLeft="@dimen/x10" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        </LinearLayout>
+        <ImageView android:id="@id/icon_img" android:layout_width="@dimen/y100" android:layout_height="@dimen/y100" android:layout_marginLeft="@dimen/x20" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</LinearLayout>

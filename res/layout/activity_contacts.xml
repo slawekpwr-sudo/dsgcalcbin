@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/new_friend_layout" android:background="#ff1a395a" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:orientation="horizontal" android:id="@id/title" android:background="@drawable/title_bg" android:layout_width="fill_parent" android:layout_height="@dimen/title_height">
+            <TextView android:textSize="@dimen/setting_title_tx" android:textColor="@color/titleColor" android:gravity="center" android:id="@id/title_tv" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/contracts" />
+            <ImageView android:id="@id/setting_img" android:background="@drawable/back_bg" android:layout_width="@dimen/back_width" android:layout_height="@dimen/back_height" android:layout_marginLeft="@dimen/x15" android:src="@drawable/setting_d_backward" android:layout_alignParentLeft="true" android:layout_centerInParent="true" android:onClick="onClick" />
+            <ImageView android:id="@id/add_friend_tv" android:background="@mipmap/add" android:visibility="gone" android:layout_width="@dimen/y80" android:layout_height="@dimen/y80" android:layout_alignParentRight="true" android:layout_centerInParent="true" android:onClick="onClick" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:background="@color/backgroundColor" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.yanhua.femv2.ui.SearchEditText android:id="@id/filter_edit" style="@style/editTextStyle" />
+            <ListView android:id="@id/contact_lv" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="fill_parent" android:divider="#ffededf3" android:dividerHeight="1.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

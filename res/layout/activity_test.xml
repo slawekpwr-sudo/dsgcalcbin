@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/tech_setting_layout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/app_default_topbar" />
+    <TextView android:id="@id/tv_log" android:scrollbars="vertical" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <Button android:id="@id/button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Create socket" android:onClick="onTestButton" />
+    <Button android:id="@id/button2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Send data" android:onClick="onSendButton" />
+    <Button android:id="@id/button3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Disconnect socket" android:onClick="onDisconnect" />
+    <Button android:id="@id/button4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Connect socket(WIFI/4G)" android:onClick="onCreateSocketWiFiOr4G" />
+    <Button android:id="@id/button5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="开启4G" android:onClick="onStart4G" />
+    <Button android:id="@id/button6" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="关闭4G" android:onClick="onStop4G" />
+</LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/setting_layout" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@drawable/title_bg" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <ImageView android:id="@id/setting_back" android:background="@drawable/back_bg" android:layout_width="@dimen/x140" android:layout_height="@dimen/x70" android:src="@mipmap/ccdp_backward" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/app_bar_right_iv" android:background="@drawable/back_bg" android:layout_width="@dimen/x160" android:layout_height="@dimen/x80" android:layout_marginRight="8.0dip" android:src="@mipmap/ccdp_reflash" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+        <TextView android:textSize="@dimen/setting_title_tx" android:typeface="sans" android:textStyle="normal" android:textColor="@color/titleColor" android:id="@id/activity_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bluetoothList" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <TextView android:textSize="@dimen/y40" android:textColor="@color/textViewColor" android:background="@color/backgroundColor" android:padding="@dimen/x20" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/selectDev" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ListView android:id="@id/mlist_lv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:divider="@color/calendarDivider" android:dividerHeight="@dimen/y1" />
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/calendar_selected_day_bg" android:gravity="center" android:id="@id/finishTv" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/y50" android:text="@string/jump" android:layout_weight="1.0" android:layout_alignParentBottom="true" android:onClick="onClickJumpStep" />
+    </RelativeLayout>
+</LinearLayout>

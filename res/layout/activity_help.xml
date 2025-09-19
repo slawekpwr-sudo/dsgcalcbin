@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/HelpWebViewContainer" android:background="#ff1b3a5b" android:layout_width="fill_parent" android:layout_height="fill_parent" android:keepScreenOn="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="left|center" android:background="@drawable/title_bg" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <ImageView android:id="@id/setting_back" android:background="@drawable/back_bg" android:layout_width="@dimen/x140" android:layout_height="@dimen/x70" android:src="@mipmap/ccdp_backward" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/app_bar_right_iv" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:src="@mipmap/ccdp_reflash" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/y48" android:textColor="#ffffffff" android:id="@id/setting_title_tx" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/helpInstructions" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <WebView android:id="@id/helpWeb" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="abc_config_prefDialogWidth">440.0dip</dimen>
+    <item type="dimen" name="abc_dialog_fixed_height_major">60.000004%</item>
+    <item type="dimen" name="abc_dialog_fixed_height_minor">90.0%</item>
+    <item type="dimen" name="abc_dialog_fixed_width_major">60.000004%</item>
+    <item type="dimen" name="abc_dialog_fixed_width_minor">90.0%</item>
+    <item type="dimen" name="abc_dialog_min_width_major">55.000008%</item>
+    <item type="dimen" name="abc_dialog_min_width_minor">79.99999%</item>
+    <dimen name="btn_text_size">22.0sp</dimen>
+    <dimen name="func_item_grid_view_height">150.0dip</dimen>
+    <dimen name="func_item_grid_view_width">150.0dip</dimen>
+    <dimen name="func_item_list_view_height">70.0dip</dimen>
+    <dimen name="func_item_text_size">20.0sp</dimen>
+    <dimen name="hex_edit_content_text_size">24.0sp</dimen>
+    <dimen name="hex_menu_height">40.0dip</dimen>
+    <dimen name="hex_menu_text_size">20.0sp</dimen>
+    <dimen name="list_item_detail_img_width">30.0dip</dimen>
+    <dimen name="list_item_divider_height">3.0dip</dimen>
+    <dimen name="list_item_height">60.0dip</dimen>
+    <dimen name="list_item_paddingEnd">16.0dip</dimen>
+    <dimen name="list_item_paddingStart">16.0dip</dimen>
+    <dimen name="list_item_text_size">20.0sp</dimen>
+</resources>

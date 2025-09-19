@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/calendar_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:background="@color/calendar_bg" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+            <include layout="@layout/app_default_topbar" />
+            <TextView android:textSize="18.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/tv_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginBottom="30.0dip" android:text="@string/string_please_select_device" />
+            <RelativeLayout android:gravity="center_horizontal" android:id="@id/layout_acdp_1" android:background="@mipmap/icon_mini_acdp_log" android:focusable="true" android:descendantFocusability="beforeDescendants" android:layout_width="wrap_content" android:layout_height="@dimen/y650" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip">
+                <ImageView android:id="@id/imageview1" android:visibility="visible" android:layout_width="@dimen/y80" android:layout_height="@dimen/x80" android:src="@mipmap/icon_sure_select_device" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" />
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:onClick="changToAcdp1" />
+            </RelativeLayout>
+            <RelativeLayout android:gravity="center_horizontal" android:id="@id/layout_acdp_2" android:background="@mipmap/icon_acdp2_log" android:focusable="true" android:descendantFocusability="beforeDescendants" android:layout_width="wrap_content" android:layout_height="@dimen/y650" android:layout_marginLeft="10.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="10.0dip">
+                <ImageView android:id="@id/imageView2" android:visibility="visible" android:layout_width="@dimen/y80" android:layout_height="@dimen/x80" android:src="@mipmap/icon_sure_select_device" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" />
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:onClick="changToAcdp2" />
+            </RelativeLayout>
+            <Button android:textSize="18.0sp" android:textColor="@color/white_red" android:id="@id/bt_sure" android:background="@drawable/btn_radius_blue" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="30.0dip" android:layout_marginTop="30.0dip" android:layout_marginRight="30.0dip" android:layout_marginBottom="8.0dip" android:text="@string/sure" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

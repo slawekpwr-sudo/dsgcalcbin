@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/userBackgroundColor" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/app_default_topbar" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/aliyunSetting" android:background="@drawable/list_item_selector" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:onClick="aliyunSetting">
+        <ImageView android:layout_gravity="center" android:background="@mipmap/language_switch" android:visibility="gone" android:layout_width="@dimen/y100" android:layout_height="@dimen/y100" />
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/aliyunTv" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/string_switch_server_aliyun" android:drawableRight="@mipmap/next" />
+    </LinearLayout>
+    <View android:background="#22222222" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="@dimen/y1" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/yanhuaSetting" android:background="@drawable/list_item_selector" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:onClick="yanhuaSetting">
+        <ImageView android:layout_gravity="center" android:background="@mipmap/language_switch" android:visibility="gone" android:layout_width="@dimen/y100" android:layout_height="@dimen/y100" />
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/developerTV" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/string_switch_server_yanhua" android:drawableRight="@mipmap/next" />
+    </LinearLayout>
+</LinearLayout>

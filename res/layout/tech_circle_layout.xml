@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#f71a395a" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/setting_title_tx" android:textColor="@color/titleColor" android:gravity="center" android:background="@drawable/title_bg" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/title_height" android:text="@string/techcircle" />
+    <LinearLayout android:orientation="vertical" android:background="@color/backgroundColor" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="@dimen/y24" android:textColor="#ff776868" android:gravity="center_vertical" android:id="@id/net_tip" android:background="#ffffdfdf" android:paddingLeft="25.0dip" android:clickable="false" android:layout_width="fill_parent" android:layout_height="@dimen/y120" android:text="@string/networkunavailable" />
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <com.yanhua.femv2.ui.SearchEditText android:id="@id/filter_edit" style="@style/editTextStyle" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/find_technician" android:background="#ffffffff" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="@dimen/item_height">
+                <ImageView android:layout_gravity="center_vertical" android:background="@mipmap/find_technician" android:clickable="false" android:layout_width="@dimen/y120" android:layout_height="@dimen/y120" />
+                <TextView android:textSize="@dimen/item_text_size" android:textColor="#ff333333" android:gravity="center_vertical" android:paddingLeft="@dimen/x18" android:clickable="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/selectTech" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/y1">
+                <View android:layout_gravity="clip_horizontal" android:background="#ffffffff" android:layout_width="@dimen/x110" android:layout_height="@dimen/y1" />
+                <View android:layout_gravity="clip_horizontal" android:background="#ffd9d9d9" android:layout_width="fill_parent" android:layout_height="@dimen/y1" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/new_friend" android:background="#ffffffff" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="@dimen/item_height">
+                <ImageView android:layout_gravity="center_vertical" android:background="@mipmap/add_friend" android:clickable="false" android:layout_width="@dimen/y120" android:layout_height="@dimen/y120" />
+                <TextView android:textSize="@dimen/y30" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="right" android:id="@id/tip" android:background="@drawable/tip_radius_red" android:visibility="gone" android:layout_width="@dimen/y40" android:layout_height="@dimen/y40" />
+                <TextView android:textSize="@dimen/item_text_size" android:textColor="#ff333333" android:gravity="center_vertical" android:paddingLeft="@dimen/x18" android:clickable="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/newFriend" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/y1">
+                <View android:layout_gravity="clip_horizontal" android:background="#ffffffff" android:layout_width="@dimen/x110" android:layout_height="@dimen/y1" />
+                <View android:layout_gravity="clip_horizontal" android:background="#ffd9d9d9" android:layout_width="fill_parent" android:layout_height="@dimen/y1" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/group_char" android:background="#ffffffff" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="@dimen/item_height">
+                <ImageView android:layout_gravity="center_vertical" android:background="@mipmap/group_chat" android:clickable="false" android:layout_width="@dimen/y120" android:layout_height="@dimen/y120" />
+                <TextView android:textSize="@dimen/item_text_size" android:textColor="#ff333333" android:gravity="center_vertical" android:paddingLeft="@dimen/x18" android:clickable="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/groupchat" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/y1">
+                <View android:layout_gravity="clip_horizontal" android:background="#ffffffff" android:layout_width="@dimen/x110" android:layout_height="@dimen/y1" />
+                <View android:layout_gravity="clip_horizontal" android:background="#ffd9d9d9" android:layout_width="fill_parent" android:layout_height="@dimen/y1" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/group_private_sfaq" android:background="#ffffffff" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="@dimen/item_height">
+                <ImageView android:layout_gravity="center_vertical" android:background="@mipmap/sfaq" android:clickable="false" android:layout_width="@dimen/y120" android:layout_height="@dimen/y120" />
+                <TextView android:textSize="@dimen/item_text_size" android:textColor="#ff333333" android:gravity="center_vertical" android:paddingLeft="@dimen/x18" android:clickable="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/groupSales" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/y1">
+                <View android:layout_gravity="clip_horizontal" android:background="#ffffffff" android:layout_width="@dimen/x110" android:layout_height="@dimen/y1" />
+                <View android:layout_gravity="clip_horizontal" android:background="#ffd9d9d9" android:layout_width="fill_parent" android:layout_height="@dimen/y1" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/group_private_tfaq" android:background="#ffffffff" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="@dimen/item_height">
+                <ImageView android:layout_gravity="center_vertical" android:background="@mipmap/tfaq" android:clickable="false" android:layout_width="@dimen/y120" android:layout_height="@dimen/y120" />
+                <TextView android:textSize="@dimen/item_text_size" android:textColor="#ff333333" android:gravity="center_vertical" android:paddingLeft="@dimen/x18" android:clickable="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/groupTech" />
+            </LinearLayout>
+            <ExpandableListView android:id="@id/friend_list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:divider="@color/backgroundColor" android:dividerHeight="@dimen/y1" />
+            <TextView android:textSize="@dimen/y24" android:gravity="center" android:id="@id/friend_count_tv" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

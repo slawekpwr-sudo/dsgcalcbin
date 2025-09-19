@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/item_text_size" android:textColor="#ff333333" android:gravity="center" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:text="@string/sex" />
+    <View android:background="#ffdddddf" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <TextView android:textSize="@dimen/item_text_size" android:textColor="#ff333333" android:gravity="center" android:id="@id/man" android:background="#fff4f4f4" android:layout_width="fill_parent" android:layout_height="@dimen/y120" android:text="@string/man" />
+    <View android:background="#ffdddddf" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <TextView android:textSize="@dimen/item_text_size" android:textColor="#ff333333" android:gravity="center" android:id="@id/woman" android:background="#fff4f4f4" android:layout_width="fill_parent" android:layout_height="@dimen/y120" android:text="@string/woman" />
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/umeng_splash_image" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitXY" />
+    <TextView android:textSize="12.0dip" android:textColor="#ccffffff" android:gravity="center" android:layout_gravity="end|top" android:id="@id/umeng_splash_countdown_tv" android:background="@drawable/umeng_union_splash_skip_shape" android:paddingLeft="8.0dip" android:paddingTop="4.0dip" android:paddingRight="8.0dip" android:paddingBottom="4.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dip" android:layout_marginRight="12.0dip" android:layout_marginEnd="12.0dip" />
+    <LinearLayout android:gravity="center" android:layout_gravity="center|bottom" android:orientation="vertical" android:id="@id/umeng_splash_action_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="40.0dip">
+        <ImageView android:id="@id/umeng_splash_shake" android:layout_width="111.0dip" android:layout_height="110.0dip" android:layout_marginBottom="30.0dip" android:src="@drawable/umeng_union_splash_shake" android:scaleType="fitXY" />
+        <ImageView android:id="@id/umeng_splash_action" android:layout_width="273.0dip" android:layout_height="52.0dip" android:src="@drawable/umeng_union_splash_action" android:scaleType="fitXY" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="end|bottom" android:id="@id/umeng_splash_mark" android:layout_width="22.0dip" android:layout_height="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="10.0dip" android:src="@drawable/umeng_union_mark3" android:layout_marginEnd="10.0dip" />
+</FrameLayout>

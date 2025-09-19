@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/y60" android:id="@id/textView11" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x50" android:layout_marginTop="@dimen/y50" android:text="@string/sendto" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x50" android:layout_marginTop="@dimen/y50">
+        <ImageView android:id="@id/iconImg" android:layout_width="@dimen/x130" android:layout_height="@dimen/x130" android:src="@mipmap/ic_launcher" />
+        <TextView android:textSize="@dimen/item_text_size" android:layout_gravity="center" android:id="@id/nickNameTv" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="\ 465465465465" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="center" android:id="@id/contentImg" android:layout_width="@dimen/x500" android:layout_height="@dimen/x500" android:layout_marginTop="@dimen/y80" android:src="@drawable/camer" />
+    <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/y100" android:layout_marginBottom="@dimen/y50">
+        <TextView android:textSize="@dimen/y50" android:textColor="@color/transparentHalf" android:id="@id/cancleTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel" />
+        <TextView android:textSize="@dimen/y50" android:textColor="@color/calendar_selected_day_bg" android:id="@id/sendTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x100" android:layout_marginRight="@dimen/x100" android:text="@string/send" />
+    </LinearLayout>
+</LinearLayout>

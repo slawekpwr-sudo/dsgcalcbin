@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_radius_white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/y50" android:textColor="#ff588cd2" android:gravity="center_vertical" android:id="@id/tv_title" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="@dimen/y120" android:text="@string/tip" />
+    <View android:background="#ff588cd2" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+    <LinearLayout android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/y250">
+        <TextView android:textSize="16.0sp" android:textColor="#ff222222" android:id="@id/tv_content" android:padding="5.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/y180" android:layout_below="@id/tv_title" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/btnList" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="@dimen/y140">
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/tb_text_color" android:gravity="center" android:id="@id/tv_exit_business" android:background="@drawable/custom_text_left_bt_no_radius_select" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/string_exit_business" android:layout_weight="1.0" />
+        <View android:id="@id/bt_split" android:background="@color/white" android:layout_width="@dimen/x3" android:layout_height="fill_parent" />
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/tb_text_color" android:gravity="center" android:id="@id/tv_wait_connect" android:background="@drawable/custom_text_right_bt_no_radius_select" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/string_retry_connect" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

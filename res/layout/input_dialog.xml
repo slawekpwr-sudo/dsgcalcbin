@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_radius_white" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/y48" android:textColor="#ff588cd2" android:gravity="center_vertical" android:id="@id/title_tv" android:padding="@dimen/x20" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/tip" />
+    <View android:background="#ff588cd2" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+    <EditText android:textSize="@dimen/y48" android:textColor="#ff222222" android:gravity="start" android:id="@id/edit_tv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/x20" android:maxLines="1" />
+    <LinearLayout android:orientation="horizontal" android:padding="@dimen/x20" android:layout_width="fill_parent" android:layout_height="@dimen/y140">
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/tb_text_color" android:gravity="center" android:id="@id/cancel_btn" android:background="@drawable/custom_text_bt_bg_select" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/cancel" android:layout_weight="1.0" />
+        <View android:id="@id/bt_split" android:background="@color/transparent" android:layout_width="@dimen/x10" android:layout_height="fill_parent" />
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/tb_text_color" android:gravity="center" android:id="@id/ok_btn" android:background="@drawable/custom_text_bt_bg_select" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/sure" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/select_tech_layout" android:background="#ff28588a" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="horizontal" android:id="@id/title" android:background="@drawable/title_bg" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/title_height">
+        <TextView android:textSize="@dimen/setting_title_tx" android:textColor="#ffffffff" android:gravity="center" android:id="@id/title_tv" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/selectTech" android:layout_weight="1.0" />
+        <ImageView android:id="@id/setting_img" android:background="@drawable/back_bg" android:layout_width="@dimen/back_width" android:layout_height="@dimen/back_height" android:layout_marginLeft="@dimen/x10" android:src="@drawable/setting_d_backward" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:background="#ffededf3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="9.0">
+        <RelativeLayout android:background="@drawable/edit_text_bg" android:layout_width="fill_parent" android:layout_height="@dimen/item_height">
+            <SearchView android:textSize="@dimen/item_text_size" android:id="@id/searchView" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toLeftOf="@id/searchImg" android:iconifiedByDefault="false" android:queryHint="@string/search" />
+            <ImageView android:gravity="center" android:id="@id/searchImg" android:background="@mipmap/search" android:visibility="gone" android:layout_width="@dimen/x60" android:layout_height="@dimen/x60" android:layout_marginRight="@dimen/x50" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <TextView android:textSize="@dimen/item_text_size" android:textColor="@color/textViewColor" android:padding="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/alltech" />
+        <TextView android:textSize="@dimen/item_text_size" android:textColor="@color/textViewColor" android:layout_gravity="center" android:id="@id/tip" android:padding="5.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/noTheTech" />
+        <ListView android:id="@id/mTechLv" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/rc_btn_cancel" android:layout_width="32.0dip" android:layout_height="fill_parent">
+        <ImageView android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/rc_file_icon_cancel" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/rc_message" android:background="@drawable/rc_ic_bubble_right" android:layout_width="@dimen/x850" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="12.0dip">
+            <io.rong.imkit.widget.AsyncImageView android:id="@id/rc_msg_iv_file_type_image" android:layout_width="52.0dip" android:layout_height="52.0dip" android:layout_marginRight="12.0dip" android:src="@drawable/rc_file_icon_word" app:RCCornerRadius="5.0dip" />
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="52.0dip">
+                <TextView android:textSize="16.0sp" android:textColor="#ff343434" android:ellipsize="middle" android:gravity="top" android:layout_gravity="top" android:id="@id/rc_msg_tv_file_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_alignParentTop="true" />
+                <TextView android:textSize="12.0sp" android:textColor="#ffa8a8a8" android:gravity="bottom" android:layout_gravity="bottom" android:id="@id/rc_msg_tv_file_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="149kb" android:layout_alignParentBottom="true" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/rc_msg_tv_file_size" android:layout_alignParentBottom="true">
+                    <TextView android:layout_gravity="center" android:id="@id/item_file_message_delete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="@string/delete" />
+                    <TextView android:layout_gravity="center" android:id="@id/item_file_message_download" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="@string/saveas" />
+                    <TextView android:layout_gravity="center" android:id="@id/item_file_message_cancle_download" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="取消下载" />
+                    <TextView android:layout_gravity="center" android:id="@id/item_file_message_open" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="@string/open" />
+                    <TextView android:layout_gravity="center" android:id="@id/item_file_message_forward" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:text="@string/translate" />
+                </LinearLayout>
+                <TextView android:textSize="12.0sp" android:textColor="#ffa8a8a8" android:id="@id/rc_msg_canceled" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:text="@string/canceled" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+        </LinearLayout>
+        <ProgressBar android:id="@id/rc_msg_pb_file_upload_progress" android:visibility="invisible" android:layout_width="211.0dip" android:layout_height="2.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="12.0dip" android:layout_marginBottom="5.0dip" style="@style/rc_pb_file_download_progress" />
+    </LinearLayout>
+</LinearLayout>

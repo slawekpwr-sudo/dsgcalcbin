@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/setting_layout" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="left|center" android:background="@drawable/title_bg" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <ImageView android:id="@id/setting_back" android:background="@drawable/back_bg" android:layout_width="@dimen/x140" android:layout_height="@dimen/x70" android:src="@mipmap/ccdp_backward" android:layout_centerVertical="true" android:onClick="onClickBackImg" />
+        <ImageView android:id="@id/app_bar_right_iv" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:src="@mipmap/ccdp_reflash" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/y48" android:typeface="sans" android:textStyle="normal" android:textColor="@color/titleColor" android:id="@id/activity_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:background="@color/userBackgroundColor" android:layout_width="fill_parent" android:layout_height="wrap_content" android:divider="@drawable/divider" android:showDividers="middle">
+        <LinearLayout android:orientation="horizontal" android:background="@drawable/list_item_selector" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:onClick="onClickDevBind">
+            <ImageView android:layout_gravity="center" android:background="@mipmap/wlan" android:layout_width="@dimen/y100" android:layout_height="@dimen/y100" />
+            <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/textView2" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/settingWlan" android:drawableRight="@mipmap/next" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:background="@drawable/list_item_selector" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:onClick="onSwitchServer">
+            <ImageView android:layout_gravity="center" android:background="@mipmap/server" android:layout_width="@dimen/y100" android:layout_height="@dimen/y100" />
+            <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/server_tv" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/settingServerchg" android:drawableRight="@mipmap/next" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/langSetting" android:background="@drawable/list_item_selector" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:onClick="changeLanguage">
+            <ImageView android:layout_gravity="center" android:background="@mipmap/language_switch" android:layout_width="@dimen/y100" android:layout_height="@dimen/y100" />
+            <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/langTextView" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="wrap_content" android:drawableRight="@mipmap/next" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/version_change" android:background="@drawable/list_item_selector" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:onClick="onChangeVersion">
+            <ImageView android:layout_gravity="center" android:background="@mipmap/icon_change_version" android:layout_width="@dimen/y100" android:layout_height="@dimen/y100" />
+            <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/version_change_title" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/string_version_change_title" android:drawableRight="@mipmap/next" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/online_blue_ll" android:background="@drawable/list_item_selector" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:onClick="onClickBlue">
+            <ImageView android:layout_gravity="center" android:background="@mipmap/router_setting_2" android:layout_width="@dimen/y100" android:layout_height="@dimen/y100" />
+            <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/tv_blutooth_setting" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/settingBlue" android:drawableRight="@mipmap/next" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_usb_wifi" android:background="@drawable/list_item_selector" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:onClick="onUsbSetWifi">
+            <ImageView android:layout_gravity="center" android:background="@mipmap/icon_usb_connect" android:layout_width="@dimen/y100" android:layout_height="@dimen/y100" />
+            <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/usb_wifi" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/string_usb_profile_wifi_title" android:drawableRight="@mipmap/next" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/online_updata_ll" android:background="@drawable/list_item_selector" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:onClick="onClickUpdate">
+            <ImageView android:layout_gravity="center" android:background="@mipmap/update" android:layout_width="@dimen/y100" android:layout_height="@dimen/y100" />
+            <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:layout_gravity="center" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/apkUpdate" android:drawableRight="@mipmap/next" />
+        </LinearLayout>
+        <View android:background="#22222222" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/y1" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/clear_cache_ll" android:background="@drawable/list_item_selector" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:onClick="onClickClearCache">
+            <ImageView android:layout_gravity="center" android:background="@mipmap/clear_cache" android:layout_width="@dimen/y100" android:layout_height="@dimen/y100" />
+            <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:layout_gravity="center" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/clearCache" android:drawableRight="@mipmap/next" />
+        </LinearLayout>
+        <View android:background="#22222222" android:layout_width="fill_parent" android:layout_height="@dimen/y1" />
+    </LinearLayout>
+</LinearLayout>

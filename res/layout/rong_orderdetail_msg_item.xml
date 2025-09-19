@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingEnd="5.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/rong_fast_item_bg" android:paddingLeft="2.0dip" android:paddingRight="2.0dip" android:layout_width="220.0dip" android:layout_height="wrap_content">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:gravity="center" android:padding="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="Order" />
+        <TextView android:background="@color/black" android:layout_width="fill_parent" android:layout_height="@dimen/y2" android:layout_marginLeft="@dimen/x5" android:layout_marginRight="@dimen/x5" />
+        <com.yanhua.femv2.ui.UrlImageView android:id="@id/item_msg_orderdetail_img" android:layout_width="220.0dip" android:layout_height="220.0dip" android:layout_marginTop="@dimen/y15" />
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/item_msg_orderdetail_title" android:padding="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="12.0sp" android:textColor="@color/gray" android:id="@id/item_msg_orderdetail_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Order Status:" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="12.0sp" android:textColor="@color/gray" android:id="@id/item_msg_orderdetail_goosnum" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Quantity:" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="12.0sp" android:textColor="@color/gray" android:id="@id/item_msg_orderdetail_sn" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <TextView android:background="@color/black" android:layout_width="fill_parent" android:layout_height="@dimen/y2" android:layout_marginLeft="@dimen/x5" android:layout_marginTop="@dimen/y5" android:layout_marginRight="@dimen/x5" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/text_button_text_blue" android:gravity="center" android:id="@id/item_msg_orderdetail_copy" android:padding="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/y5" android:text="Copy Order Number" />
+    </LinearLayout>
+</android.support.constraint.ConstraintLayout>

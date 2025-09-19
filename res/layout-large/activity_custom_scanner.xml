@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/app_default_topbar" />
+    <com.journeyapps.barcodescanner.DecoratedBarcodeView android:id="@id/zxing_barcode_scanner" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_constraintTop_toBottomOf="@id/title" app:zxing_scanner_layout="@layout/custom_barcode_scanner" />
+    <Button android:id="@id/switch_flashlight" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="turn_on_flashlight" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:onClick="switchFlashlight" />
+</android.support.constraint.ConstraintLayout>

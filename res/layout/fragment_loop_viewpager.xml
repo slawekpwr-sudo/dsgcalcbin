@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yanhua.femv2.ui.dlg.devConnTypeJava.LoopViewPager android:id="@id/viewpager" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <me.relex.circleindicator.CircleIndicator android:layout_gravity="bottom" android:id="@id/indicator" android:layout_width="fill_parent" android:layout_height="48.0dip" app:ci_drawable="@drawable/ic_lens_blue_24dp" app:ci_drawable_unselected="@drawable/ic_lens_gray_24dp" />
+</FrameLayout>

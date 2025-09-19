@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/app_default_topbar" />
+    <ImageView android:id="@id/image_picture" android:layout_width="fill_parent" android:layout_height="@dimen/x400" android:layout_marginLeft="@dimen/x10" android:layout_marginTop="@dimen/x12" android:layout_marginRight="@dimen/x10" android:layout_marginBottom="@dimen/x12" android:src="@mipmap/vinimgbackground" />
+    <TextView android:textSize="@dimen/list_item_text_size" android:textColor="@color/list_item_tv_hint_color" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x10" android:layout_marginRight="@dimen/x10" android:text="@string/vincode_identify" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x10" android:layout_marginRight="@dimen/x10">
+        <EditText android:id="@id/edt_aivnum_1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/x80" android:layout_marginLeft="@dimen/x10" android:layout_marginTop="@dimen/x12" android:layout_marginRight="@dimen/x10" android:layout_marginBottom="@dimen/x12">
+        <TextView android:textSize="@dimen/list_item_text_size" android:textColor="@color/list_item_tv_hint_color" android:gravity="center" android:id="@id/txt_getpicture" android:background="@drawable/list_item_selector" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/x20" android:text="@string/vincode_getimg" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/list_item_text_size" android:textColor="@color/list_item_tv_hint_color" android:gravity="center" android:id="@id/txt_queryvin" android:background="@drawable/list_item_selector" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginRight="@dimen/x20" android:text="@string/vincode_query" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

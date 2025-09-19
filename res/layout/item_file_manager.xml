@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout android:layout_width="fill_parent" android:layout_height="50.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/file_icon_layout" android:layout_width="50.0dip" android:layout_height="50.0dip" app:layout_constraintStart_toStartOf="parent">
+        <ImageView android:layout_gravity="center" android:id="@id/file_icon_v" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+    <TextView android:ellipsize="end" android:gravity="start|center" android:id="@id/file_name_tv" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="2018/12/12 12:88:88" android:maxLines="1" android:singleLine="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/file_size_tv" app:layout_constraintStart_toEndOf="@id/file_icon_layout" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:gravity="center" android:id="@id/file_size_tv" android:layout_width="100.0dip" android:layout_height="fill_parent" android:text="19,999,999KB" android:layout_marginStart="5.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/file_datetime_tv" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:gravity="center" android:id="@id/file_datetime_tv" android:layout_width="150.0dip" android:layout_height="fill_parent" android:text="2018/12/12 12:88:88" android:layout_marginStart="5.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</android.support.constraint.ConstraintLayout>

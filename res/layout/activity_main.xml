@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/activity_main_layout" android:background="#ff28588a" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <FrameLayout android:id="@id/fragment_container" android:background="@color/backgroundColor" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" />
+        <View android:background="#ffcccccc" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <LinearLayout android:orientation="horizontal" android:background="#fff4f4f4" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="11.0">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/tool_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" android:onClick="onClick">
+                <ImageView android:id="@id/tool_img" android:background="@mipmap/tool_on" android:layout_width="@dimen/y65" android:layout_height="@dimen/y65" />
+                <TextView android:textSize="@dimen/y30" android:id="@id/tool_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/CCDP" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/tech_circle_layout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" android:onClick="onClick">
+                <FrameLayout android:layout_width="@dimen/x200" android:layout_height="@dimen/y110">
+                    <TextView android:textSize="@dimen/y16" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="right" android:id="@id/new_friend_unread_tv" android:background="@drawable/tip_radius_red" android:visibility="gone" android:layout_width="@dimen/y30" android:layout_height="@dimen/y30" />
+                    <ImageView android:layout_gravity="center|top" android:id="@id/tech_circle_img" android:background="@mipmap/tech_circle_off" android:layout_width="@dimen/y65" android:layout_height="@dimen/y65" />
+                    <TextView android:textSize="@dimen/y30" android:layout_gravity="center|bottom" android:id="@id/tech_circle_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/techcircle" android:maxLines="1" />
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/message_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" android:onClick="onClick">
+                <FrameLayout android:layout_width="@dimen/x200" android:layout_height="@dimen/y110">
+                    <TextView android:textSize="@dimen/y16" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="right" android:id="@id/unread_tv" android:background="@drawable/tip_radius_red" android:visibility="gone" android:layout_width="@dimen/y30" android:layout_height="@dimen/y30" />
+                    <ImageView android:layout_gravity="center|top" android:id="@id/message_img" android:background="@mipmap/message_off" android:layout_width="@dimen/y65" android:layout_height="@dimen/y65" />
+                    <TextView android:textSize="@dimen/y30" android:layout_gravity="center|bottom" android:id="@id/message_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/message" />
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/learning_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" android:onClick="onClick">
+                <FrameLayout android:layout_width="@dimen/x200" android:layout_height="@dimen/y110">
+                    <LinearLayout android:gravity="center_horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                        <ImageView android:layout_gravity="center|top" android:id="@id/learning_img" android:background="@mipmap/learn_off" android:layout_width="@dimen/y65" android:layout_height="@dimen/y65" />
+                        <View android:id="@id/learning_red_point" android:background="@drawable/oval_red" android:visibility="invisible" android:layout_width="@dimen/y16" android:layout_height="@dimen/y16" android:layout_marginLeft="-8.0dip" android:layout_marginTop="@dimen/y5" />
+                    </LinearLayout>
+                    <TextView android:textSize="@dimen/y30" android:layout_gravity="center|bottom" android:id="@id/learning_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/learning" />
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/user_info_layout" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" android:onClick="onClick">
+                <LinearLayout android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:id="@id/user_info_img" android:background="@mipmap/user_info_off" android:layout_width="@dimen/y65" android:layout_height="@dimen/y65" />
+                    <View android:id="@id/user_info_red_point" android:background="@drawable/oval_red" android:visibility="invisible" android:layout_width="@dimen/y16" android:layout_height="@dimen/y16" android:layout_marginLeft="-8.0dip" android:layout_marginTop="@dimen/y5" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/y30" android:id="@id/user_info_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/mine" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

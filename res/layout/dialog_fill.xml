@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/setting_title_tx" android:textColor="#ff588cd2" android:gravity="center_vertical" android:id="@id/title_tv" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:text="@string/filltemp" />
+    <View android:background="#ff588cd2" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:paddingLeft="@dimen/x20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hexStartAddress" />
+        <EditText android:id="@id/dialog_hex_fill_start_et" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLength="6" android:digits="0123456789abcdefABCDEF" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:paddingLeft="@dimen/x20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hexEndAddress" />
+        <EditText android:id="@id/dialog_hex_fill_end_et" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minWidth="@dimen/x500" android:maxLength="6" android:digits="0123456789abcdefABCDEF" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <Button android:id="@id/fill_btn" android:paddingLeft="@dimen/x20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/hexFillData" />
+        <EditText android:id="@id/dialog_hex_fill_content_et" android:visibility="gone" android:layout_width="@dimen/x500" android:layout_height="wrap_content" android:minWidth="@dimen/x500" android:maxLength="4" android:digits="0123456789abcdefABCDEF" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/load_file_tip_ll" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/importfile" />
+        <TextView android:id="@id/load_file_tip_tv" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/y160">
+        <Button android:textSize="@dimen/setting_title_tx" android:textColor="#ffffffff" android:id="@id/load_bt" android:background="#ff477cb3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/imported" android:layout_weight="1.0" />
+        <View android:background="#ff588cd2" android:layout_width="@dimen/x2" android:layout_height="fill_parent" />
+        <Button android:textSize="@dimen/setting_title_tx" android:textColor="#ffffffff" android:id="@id/continue_bt" android:background="#ff477cb3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/sure" android:layout_weight="1.0" />
+        <View android:background="#ff588cd2" android:layout_width="@dimen/x2" android:layout_height="fill_parent" />
+        <Button android:textSize="@dimen/setting_title_tx" android:textColor="#ffffffff" android:id="@id/cancle_bt" android:background="#ff477cb3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/cancel" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

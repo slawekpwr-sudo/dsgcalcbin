@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/y48" android:textColor="#ff588cd2" android:gravity="center_vertical" android:id="@id/titleTv" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:text="@string/checkPin" />
+    <View android:id="@id/line" android:background="#ff588cd2" android:layout_width="fill_parent" android:layout_height="@dimen/y2" android:layout_below="@id/titleTv" />
+    <com.yanhua.femv2.ui.ChipPinView android:id="@id/chipPinView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_above="@id/bottom" android:layout_below="@id/line" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/bottom" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:layout_alignParentBottom="true">
+        <Button android:textSize="@dimen/y48" android:textColor="#ffffffff" android:id="@id/cancelBtn" android:background="#ff477cb3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/cancel" android:layout_weight="1.0" />
+        <View android:background="#ff588cd2" android:layout_width="@dimen/x2" android:layout_height="fill_parent" />
+        <Button android:textSize="@dimen/y48" android:textColor="#ffffffff" android:id="@id/continueBtn" android:background="#ff477cb3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/sure" android:layout_weight="1.0" />
+    </LinearLayout>
+</RelativeLayout>

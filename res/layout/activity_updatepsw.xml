@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#fff0eff5" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@drawable/title_bg" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <ImageView android:id="@id/setting_back" android:background="@drawable/back_bg" android:layout_width="@dimen/x140" android:layout_height="@dimen/x70" android:src="@mipmap/ccdp_backward" android:layout_centerVertical="true" android:onClick="onClickBackImg" />
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/titleColor" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/updatePsw" android:layout_alignBottom="@id/setting_back" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="@dimen/y180" android:layout_marginTop="@dimen/y40">
+        <TextView android:textSize="@dimen/y40" android:textColor="@android:color/holo_red_light" android:gravity="center" android:padding="@dimen/x20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="*" />
+        <TextView android:textSize="@dimen/y40" android:gravity="left|center" android:layout_width="@dimen/x180" android:layout_height="fill_parent" android:text="@string/oldPsw" />
+        <EditText android:textSize="@dimen/y40" android:layout_gravity="center" android:id="@id/oldPswEt" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/x30" android:hint="@string/inputoldPsw" android:lines="1" android:inputType="textPassword" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="@dimen/y180" android:layout_marginTop="@dimen/y40">
+        <TextView android:textSize="@dimen/y40" android:textColor="@android:color/holo_red_light" android:gravity="center" android:padding="@dimen/x20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="*" />
+        <TextView android:textSize="@dimen/y40" android:gravity="left|center" android:layout_width="@dimen/x180" android:layout_height="fill_parent" android:text="@string/newPswtip" />
+        <EditText android:textSize="@dimen/y40" android:layout_gravity="center" android:id="@id/newPswEt" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/x30" android:hint="@string/inputnewPsw" android:lines="1" android:inputType="textPassword" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="@dimen/y180" android:layout_marginTop="@dimen/y40">
+        <TextView android:textSize="@dimen/y40" android:textColor="@android:color/holo_red_light" android:gravity="center" android:padding="@dimen/x20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="*" />
+        <TextView android:textSize="@dimen/y40" android:gravity="left|center" android:layout_width="@dimen/x180" android:layout_height="fill_parent" android:text="@string/surePsw" />
+        <EditText android:textSize="@dimen/y40" android:layout_gravity="center" android:id="@id/surePswEt" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/x30" android:hint="@string/inputnewPsw" android:lines="1" android:inputType="textPassword" />
+    </LinearLayout>
+    <Button android:textSize="@dimen/y48" android:textColor="@color/white_red" android:id="@id/updateBtn" android:background="@color/colorStatusBar" android:layout_width="fill_parent" android:layout_height="@dimen/y150" android:layout_marginLeft="@dimen/x50" android:layout_marginTop="@dimen/y150" android:layout_marginRight="@dimen/x50" android:text="@string/updateNow" android:onClick="onClickUpdateBtn" />
+</LinearLayout>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#fff0eff5" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:onClick="backgroundClick"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/app_default_topbar" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:onClick="backgroundClick">
+                <LinearLayout android:orientation="horizontal" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="40.0dip">
+                    <TextView android:textSize="20.0sp" android:textColor="@android:color/holo_red_light" android:gravity="center" android:layout_width="30.0dip" android:layout_height="fill_parent" android:text="*" />
+                    <TextView android:textSize="16.0sp" android:textColor="@color/hintTextColor" android:gravity="start|center" android:layout_width="80.0dip" android:layout_height="fill_parent" android:text="@string/countryZone" />
+                    <LinearLayout android:orientation="horizontal" android:background="@drawable/reg_edit_bg_select" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="3.0dip" android:onClick="onCountyZone">
+                        <TextView android:textSize="16.0sp" android:textColorHint="@color/backgroundColor" android:ellipsize="end" android:gravity="start|center" android:id="@id/zoneNumberTv" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/defaultZone" android:lines="1" android:layout_weight="1.0" android:paddingStart="5.0dip" android:paddingEnd="5.0dip" />
+                        <TextView android:textSize="20.0sp" android:textColor="@color/footerTextColorNormal" android:gravity="center" android:paddingBottom="2.0dip" android:layout_width="30.0dip" android:layout_height="fill_parent" android:text=">" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:background="#ffffffff" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="3.0dip">
+                    <TextView android:textSize="20.0sp" android:textColor="@android:color/holo_red_light" android:gravity="center" android:layout_width="30.0dip" android:layout_height="fill_parent" android:text="*" />
+                    <TextView android:textSize="16.0sp" android:textColor="@color/hintTextColor" android:gravity="start|center" android:layout_width="80.0dip" android:layout_height="fill_parent" android:text="@string/phoneNum" />
+                    <EditText android:textSize="16.0sp" android:textColorHint="@color/backgroundColor" android:ellipsize="end" android:layout_gravity="center" android:id="@id/phoneNumberEt" android:background="@drawable/reg_edit_bg_select" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="3.0dip" android:hint="@string/inputphoneNumber" android:singleLine="true" android:maxLength="11" android:inputType="phone" android:paddingStart="5.0dip" android:paddingEnd="5.0dip" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:background="#ffffffff" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="3.0dip">
+                    <TextView android:textSize="20.0sp" android:textColor="@android:color/holo_red_light" android:gravity="center" android:layout_width="30.0dip" android:layout_height="fill_parent" android:text="*" />
+                    <TextView android:textSize="16.0sp" android:textColor="@color/hintTextColor" android:gravity="start|center" android:layout_width="80.0dip" android:layout_height="fill_parent" android:text="@string/password" />
+                    <RelativeLayout android:orientation="horizontal" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                        <LinearLayout android:focusable="true" android:focusableInTouchMode="true" android:layout_width="0.0dip" android:layout_height="0.0dip" />
+                        <EditText android:textSize="16.0sp" android:textColorHint="@color/backgroundColor" android:layout_gravity="center" android:id="@id/pswEt" android:background="@drawable/reg_edit_bg_select" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="5.0dip" android:hint="@string/pswloginTip" android:lines="1" android:maxLength="10" android:digits="0123456789qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM!@#$%^*()_+-=';|/" android:inputType="textPassword" android:paddingStart="5.0dip" android:paddingEnd="5.0dip" />
+                        <FrameLayout android:padding="8.0dip" android:layout_width="50.0dip" android:layout_height="fill_parent" android:layout_centerInParent="true" android:layout_alignParentEnd="true">
+                            <ImageView android:layout_gravity="center" android:id="@id/eyeImg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@mipmap/eyeiconinvisible" android:onClick="onClickPswEye" />
+                        </FrameLayout>
+                    </RelativeLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:background="#ffffffff" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="3.0dip">
+                    <TextView android:textSize="20.0sp" android:textColor="@android:color/holo_red_light" android:gravity="center" android:layout_width="30.0dip" android:layout_height="fill_parent" android:text="*" />
+                    <TextView android:textSize="16.0sp" android:textColor="@color/hintTextColor" android:gravity="start|center" android:layout_gravity="center" android:id="@id/textView8" android:layout_width="80.0dip" android:layout_height="fill_parent" android:text="@string/surePsw" />
+                    <RelativeLayout android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                        <EditText android:textSize="16.0sp" android:textColorHint="@color/backgroundColor" android:layout_gravity="center" android:id="@id/surePswEt" android:background="@drawable/reg_edit_bg_select" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="5.0dip" android:hint="@string/inputSurePsw" android:lines="1" android:maxLength="10" android:digits="0123456789qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM!@#$%^*()_+-=';|/" android:inputType="textPassword" android:paddingStart="5.0dip" android:paddingEnd="5.0dip" />
+                        <FrameLayout android:padding="8.0dip" android:layout_width="50.0dip" android:layout_height="fill_parent" android:layout_centerInParent="true" android:layout_alignParentEnd="true">
+                            <ImageView android:id="@id/eyeImg1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/eyeiconinvisible" android:onClick="onClickSurePswEye" />
+                        </FrameLayout>
+                    </RelativeLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="3.0dip">
+                    <RadioGroup android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                        <RadioButton android:textSize="14.0sp" android:textColor="@color/calendar_selected_day_bg" android:id="@id/vCodeRb" android:layout_width="fill_parent" android:layout_height="fill_parent" android:checked="true" android:button="@drawable/ischeck" android:text="@string/getSMSVcode" android:layout_weight="1.0" android:onClick="codeTypeSMS" android:layout_marginStart="16.0dip" />
+                        <RadioButton android:textSize="14.0sp" android:id="@id/devCodeRb" android:layout_width="fill_parent" android:layout_height="fill_parent" android:button="@drawable/ischeck" android:text="@string/getDevVcode" android:layout_weight="1.0" android:onClick="codeTypeDev" />
+                    </RadioGroup>
+                    <TextView android:textSize="@dimen/y38" android:textColor="@color/calendar_selected_day_bg" android:gravity="center" android:id="@id/vCodeTv" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/getSMSVcode" android:layout_weight="1.0" android:onClick="codeTypeSMS" />
+                    <TextView android:textSize="@dimen/y38" android:gravity="center" android:id="@id/devCodeTv" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/getDevVcode" android:layout_weight="1.0" android:onClick="codeTypeDev" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:background="#ffffffff" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="3.0dip">
+                    <TextView android:textSize="20.0sp" android:textColor="@android:color/holo_red_light" android:gravity="center" android:layout_width="30.0dip" android:layout_height="fill_parent" android:text="*" />
+                    <TextView android:textSize="16.0sp" android:textColor="@color/hintTextColor" android:gravity="start|center" android:layout_width="80.0dip" android:layout_height="fill_parent" android:text="@string/verificationCode" />
+                    <EditText android:textSize="16.0sp" android:textColorHint="@color/backgroundColor" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/captchaEt" android:background="@drawable/reg_edit_bg_select" android:layout_width="80.0dip" android:layout_height="fill_parent" android:layout_margin="5.0dip" android:hint="@string/inputVCode" android:singleLine="true" android:maxLength="11" android:inputType="phone" android:paddingStart="5.0dip" android:paddingEnd="5.0dip" />
+                    <View android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" />
+                    <TextView android:textSize="16.0sp" android:textColor="@color/white_red" android:gravity="center" android:id="@id/getCodeTv" android:background="@drawable/btn_radius_blue" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip" android:text="@string/getCode" android:onClick="onClickGetVCode" android:paddingStart="5.0dip" android:paddingEnd="5.0dip" android:layout_marginEnd="5.0dip" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="8.0dip">
+                    <TextView android:textColor="@color/hintTextColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bindDeviceName" />
+                    <TextView android:id="@id/device_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="5.0dip" />
+                </LinearLayout>
+                <Button android:textSize="18.0sp" android:textColor="@color/white_red" android:id="@id/registerBtn" android:background="@drawable/btn_radius_blue" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_margin="16.0dip" android:text="@string/sure" android:onClick="onClickOK" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</LinearLayout>

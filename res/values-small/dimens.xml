@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="btn_text_size">18.0sp</dimen>
+    <dimen name="func_item_grid_view_height">100.0dip</dimen>
+    <dimen name="func_item_grid_view_width">100.0dip</dimen>
+    <dimen name="func_item_text_size">16.0sp</dimen>
+    <dimen name="hex_edit_content_text_size">13.0sp</dimen>
+    <dimen name="hex_menu_height">26.0dip</dimen>
+    <dimen name="list_item_detail_img_width">20.0dip</dimen>
+    <dimen name="list_item_divider_height">1.0dip</dimen>
+    <dimen name="list_item_height">40.0dip</dimen>
+    <dimen name="list_item_paddingEnd">5.0dip</dimen>
+    <dimen name="list_item_paddingStart">5.0dip</dimen>
+    <dimen name="list_item_text_size">14.0sp</dimen>
+</resources>

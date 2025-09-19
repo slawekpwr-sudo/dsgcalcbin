@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_radius_white" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/setting_title_tx" android:textColor="#ff588cd2" android:gravity="center_vertical" android:id="@id/title_tv" android:padding="@dimen/x20" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/blockSelecttemp" />
+    <View android:background="#ff588cd2" android:layout_width="fill_parent" android:layout_height="@dimen/y2" android:layout_marginBottom="5.0dip" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:gravity="center" android:id="@id/firstHint" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/hexStartAddress" android:layout_marginStart="20.0dip" />
+            <EditText android:id="@id/firstEdit" android:background="@drawable/reg_edit_bg_select" android:layout_width="100.0dip" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:maxLength="6" android:digits="0123456789abcdefABCDEF" android:paddingStart="3.0dip" android:paddingEnd="3.0dip" />
+            <TextView android:gravity="center" android:id="@id/minValueHint" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginStart="10.0dip" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip">
+            <TextView android:gravity="center" android:id="@id/secondHint" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/hexEndAddress" android:layout_marginStart="20.0dip" />
+            <EditText android:textColor="@color/black" android:id="@id/secondEdit" android:background="@drawable/reg_edit_bg_select" android:layout_width="100.0dip" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:maxLength="6" android:digits="0123456789abcdefABCDEF" android:paddingStart="3.0dip" android:paddingEnd="3.0dip" />
+            <TextView android:gravity="center" android:id="@id/maxValueHint" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginStart="10.0dip" />
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout android:id="@id/extra_layout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:layout_marginStart="20.0dip" android:layout_marginEnd="20.0dip">
+        <include layout="@layout/dlg_hex_fill_extra" />
+    </FrameLayout>
+    <LinearLayout android:orientation="horizontal" android:padding="@dimen/x20" android:layout_width="fill_parent" android:layout_height="@dimen/y140">
+        <TextView android:textSize="@dimen/setting_title_tx" android:textColor="@color/tb_text_color" android:gravity="center" android:id="@id/okBtn" android:background="@drawable/custom_text_bt_bg_select" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/sure" android:layout_weight="1.0" />
+        <View android:id="@id/bt_split" android:background="@color/transparent" android:layout_width="@dimen/x10" android:layout_height="fill_parent" />
+        <TextView android:textSize="@dimen/setting_title_tx" android:textColor="@color/tb_text_color" android:gravity="center" android:id="@id/cancelBtn" android:background="@drawable/custom_text_bt_bg_select" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/cancel" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

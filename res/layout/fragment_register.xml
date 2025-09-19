@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#fff0eff5" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@drawable/title_bg" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <ImageView android:id="@id/setting_back" android:background="@drawable/back_bg" android:layout_width="@dimen/x140" android:layout_height="@dimen/x70" android:src="@mipmap/ccdp_backward" android:layout_centerVertical="true" android:onClick="onClickBackImg" />
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/titleColor" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/register" android:layout_alignBottom="@id/setting_back" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="@dimen/y160">
+                    <TextView android:textSize="@dimen/y40" android:textColor="@android:color/holo_red_light" android:gravity="center" android:padding="@dimen/x20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="*" />
+                    <TextView android:textSize="@dimen/y40" android:gravity="left|center" android:layout_width="@dimen/x180" android:layout_height="fill_parent" android:text="@string/phoneNum" />
+                    <EditText android:textSize="@dimen/y40" android:textColorHint="@color/backgroundColor" android:layout_gravity="center" android:id="@id/phoneNumberEt" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/x30" android:hint="@string/inputphoneNumber" android:lines="1" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:layout_marginTop="@dimen/y10">
+                    <TextView android:textSize="@dimen/y40" android:textColor="@android:color/holo_red_light" android:gravity="center" android:padding="@dimen/x20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="*" />
+                    <TextView android:textSize="@dimen/y40" android:gravity="left|center" android:layout_width="@dimen/x180" android:layout_height="fill_parent" android:text="@string/password" />
+                    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                        <EditText android:textSize="@dimen/y40" android:textColorHint="@color/backgroundColor" android:layout_gravity="center" android:id="@id/pswEt" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/x30" android:hint="@string/pswloginTip" android:lines="1" android:maxLength="10" android:digits="0123456789qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM!@#$%^*()_+-=';|/" android:inputType="textPassword" />
+                    </RelativeLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:layout_marginTop="@dimen/y10">
+                    <TextView android:textSize="@dimen/y40" android:textColor="@android:color/holo_red_light" android:gravity="center" android:layout_gravity="center" android:padding="@dimen/x20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="*" />
+                    <TextView android:textSize="@dimen/y40" android:gravity="left|center" android:layout_gravity="center" android:id="@id/textView8" android:layout_width="@dimen/x180" android:layout_height="fill_parent" android:text="@string/surePsw" />
+                    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+                        <EditText android:textSize="@dimen/y40" android:textColorHint="@color/backgroundColor" android:layout_gravity="center" android:id="@id/surePswEt" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/x30" android:hint="@string/inputSurePsw" android:lines="1" android:maxLength="10" android:digits="0123456789qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM!@#$%^*()_+-=';|/" android:inputType="textPassword" />
+                    </RelativeLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:layout_marginTop="@dimen/y10">
+                    <RadioGroup android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                        <RadioButton android:textSize="@dimen/y38" android:textColor="@color/calendar_selected_day_bg" android:id="@id/vCodeRb" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/x30" android:checked="true" android:button="@drawable/ischeck" android:text="@string/getSMSVcode" android:layout_weight="1.0" />
+                        <RadioButton android:textSize="@dimen/y38" android:id="@id/devCodeRb" android:layout_width="fill_parent" android:layout_height="fill_parent" android:button="@drawable/ischeck" android:text="@string/getDevVcode" android:layout_weight="1.0" />
+                    </RadioGroup>
+                    <TextView android:textSize="@dimen/y38" android:textColor="@color/calendar_selected_day_bg" android:gravity="center" android:id="@id/vCodeTv" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/getSMSVcode" android:layout_weight="1.0" android:onClick="codeTypeSMS" />
+                    <TextView android:textSize="@dimen/y38" android:gravity="center" android:id="@id/devCodeTv" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/getDevVcode" android:layout_weight="1.0" android:onClick="codeTypeDev" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:layout_marginTop="@dimen/y10">
+                    <TextView android:textSize="@dimen/y40" android:textColor="@android:color/holo_red_light" android:gravity="center" android:padding="@dimen/x20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="*" />
+                    <TextView android:textSize="@dimen/y40" android:gravity="left|center" android:layout_width="@dimen/x180" android:layout_height="fill_parent" android:text="@string/verificationCode" />
+                    <EditText android:textSize="@dimen/y40" android:textColorHint="@color/backgroundColor" android:layout_gravity="center" android:id="@id/vCodeEt" android:layout_width="@dimen/x450" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/x30" android:hint="@string/inputVCode" android:lines="1" android:maxLength="4" android:digits="\ 0123456789" />
+                    <TextView android:textSize="@dimen/y48" android:textColor="@color/white_red" android:gravity="center" android:id="@id/getvcodeTv" android:background="@drawable/btn_radius_blue" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="@dimen/x10" android:text="@string/getCode" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:layout_marginTop="@dimen/y10">
+                    <TextView android:textSize="@dimen/y40" android:textColor="@android:color/holo_red_light" android:gravity="center" android:padding="@dimen/x20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="*" />
+                    <TextView android:textSize="@dimen/y40" android:gravity="left|center" android:layout_width="@dimen/x180" android:layout_height="fill_parent" android:text="@string/mailbox" />
+                    <EditText android:textSize="@dimen/y40" android:textColorHint="@color/backgroundColor" android:layout_gravity="center" android:id="@id/mailEt" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/x30" android:hint="@string/inputMailbox" android:lines="1" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:layout_marginTop="@dimen/y10">
+                    <TextView android:textSize="@dimen/y40" android:textColor="@android:color/holo_red_light" android:gravity="center" android:padding="@dimen/x20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="*" />
+                    <TextView android:textSize="@dimen/y40" android:gravity="left|center" android:layout_width="@dimen/x180" android:layout_height="fill_parent" android:text="@string/company" />
+                    <EditText android:textSize="@dimen/y40" android:textColorHint="@color/backgroundColor" android:layout_gravity="center" android:id="@id/companyEt" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/x30" android:hint="@string/inputCompanyName" android:lines="1" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:layout_marginTop="@dimen/y10">
+                    <TextView android:textSize="@dimen/y40" android:textColor="@android:color/holo_red_light" android:gravity="center" android:padding="@dimen/x20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="*" />
+                    <TextView android:textSize="@dimen/y40" android:gravity="left|center" android:id="@id/textView13" android:layout_width="@dimen/x180" android:layout_height="fill_parent" android:text="@string/address" />
+                    <EditText android:textSize="@dimen/y40" android:textColorHint="@color/backgroundColor" android:layout_gravity="center" android:id="@id/addressEt" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/x30" android:hint="@string/inputAddress" android:lines="1" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/y40" android:id="@id/textView12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x40" android:layout_marginTop="@dimen/y20" android:text="@string/currConnectDev" />
+                    <TextView android:textSize="@dimen/y40" android:id="@id/cDeviveTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/y20" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/y40" android:textColor="@android:color/holo_red_light" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x40" android:text="@string/registerTip" />
+                <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/procoll" android:paddingLeft="@dimen/x20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/y10">
+                    <CheckBox android:id="@id/agreed_chb" android:background="@drawable/ischeck" android:layout_width="@dimen/y50" android:layout_height="@dimen/y50" android:checked="true" android:button="@null" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+                    <TextView android:textSize="@dimen/item_text_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:text="@string/readAndAgree" />
+                    <TextView android:textSize="@dimen/item_text_size" android:textColor="#ff00adee" android:id="@id/pro_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="@string/licenseprotocol" />
+                </LinearLayout>
+                <Button android:textSize="@dimen/y48" android:textColor="@color/white_red" android:id="@id/registerBtn" android:background="@drawable/btn_radius_blue" android:layout_width="fill_parent" android:layout_height="@dimen/y140" android:layout_marginLeft="@dimen/x50" android:layout_marginRight="@dimen/x50" android:text="@string/registerNow" android:onClick="onClickRegister" />
+                <LinearLayout android:orientation="horizontal" android:background="@android:color/white" android:padding="@dimen/x50" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+                    <TextView android:textSize="@dimen/y48" android:textColor="@color/textviewblue" android:gravity="center" android:id="@id/jumpTv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/goLogin" android:layout_weight="1.0" android:layout_centerInParent="true" />
+                    <TextView android:textSize="@dimen/y48" android:textColor="@color/calendar_selected_day_bg" android:gravity="center" android:id="@id/finishTv" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/jump" android:layout_weight="1.0" android:onClick="onClickJumpStep" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</LinearLayout>

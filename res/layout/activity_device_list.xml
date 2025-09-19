@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/calendar_active_month_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/app_default_topbar" />
+    <RelativeLayout android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/item_text_size" android:id="@id/devHint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="15.0dip" android:text="@string/currConnectDev" android:layout_centerInParent="true" android:layout_marginStart="@dimen/x20" android:layout_alignParentStart="true" />
+        <TextView android:textSize="@dimen/item_text_size" android:textColor="@color/textviewblue" android:id="@id/bindWithUserTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bindWithUser" android:layout_below="@id/devHint" android:layout_marginStart="50.0dip" android:layout_alignParentStart="true" />
+    </RelativeLayout>
+    <TextView android:textSize="@dimen/item_text_size" android:gravity="center_vertical" android:id="@id/cBindNameTv" android:background="@android:color/white" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <TextView android:textSize="@dimen/item_text_size" android:gravity="center_vertical" android:id="@id/cBindTv" android:background="@android:color/white" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <TextView android:textSize="@dimen/item_text_size" android:gravity="center_vertical" android:id="@id/cBindVersionTv" android:background="@android:color/white" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <TextView android:textSize="@dimen/item_text_size" android:textColor="@color/calendarDivider" android:id="@id/textView10" android:paddingBottom="@dimen/y20" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x20" android:layout_marginTop="@dimen/y120" android:text="@string/userBindDevices" />
+    <ListView android:id="@id/deviceList" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

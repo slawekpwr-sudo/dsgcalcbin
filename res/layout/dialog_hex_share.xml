@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/setting_title_tx" android:textColor="#ff588cd2" android:gravity="center_vertical" android:id="@id/title_tv" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:text="@string/sharetemp" />
+    <View android:background="#ff588cd2" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:id="@id/filename_et_ll" android:layout_width="fill_parent" android:layout_height="@dimen/y150" android:layout_above="@id/bottom">
+            <TextView android:textSize="@dimen/y48" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fileName" />
+            <EditText android:textSize="@dimen/y48" android:id="@id/filename_et" android:layout_width="fill_parent" android:layout_height="@dimen/y150" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/bottom" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <View android:layout_width="@dimen/y1" android:layout_height="fill_parent" />
+            <Button android:textSize="@dimen/setting_title_tx" android:textColor="#ffffffff" android:id="@id/sure_btn" android:background="#ff477cb3" android:layout_width="fill_parent" android:layout_height="@dimen/y150" android:text="@string/sure" android:layout_weight="1.0" android:layout_alignParentBottom="true" />
+            <View android:layout_width="@dimen/y1" android:layout_height="fill_parent" />
+            <Button android:textSize="@dimen/setting_title_tx" android:textColor="#ffffffff" android:id="@id/close_btn" android:background="#ff477cb3" android:layout_width="fill_parent" android:layout_height="@dimen/y150" android:text="@string/cancel" android:layout_weight="1.0" android:layout_alignParentBottom="true" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

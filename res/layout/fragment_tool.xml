@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="horizontal" android:id="@id/title" android:background="@drawable/title_bg" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <TextView android:textSize="@dimen/y48" android:typeface="sans" android:textStyle="normal" android:textColor="@color/titleColor" android:id="@id/title_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_name" android:layout_weight="1.0" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/dev_img" android:background="@drawable/back_bg" android:padding="@dimen/y8" android:visibility="gone" android:layout_width="@dimen/x140" android:layout_height="@dimen/x70" android:src="@mipmap/dev_disconected" android:layout_weight="4.0" android:layout_centerInParent="true" android:onClick="onClickDevBtn" />
+        <TextView android:textColor="@android:color/white" android:gravity="center_vertical" android:id="@id/connect_tv" android:paddingRight="@dimen/y8" android:layout_width="wrap_content" android:layout_height="@dimen/x70" android:text="@string/unfindDev" android:layout_toLeftOf="@id/signal_tv" android:layout_centerInParent="true" />
+        <TextView android:textColor="@android:color/white" android:id="@id/signal_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/setting_img" android:padding="@dimen/x10" android:focusable="true" android:clickable="true" android:layout_width="@dimen/x120" android:layout_height="@dimen/x80" android:src="@mipmap/setting" android:layout_alignTop="@id/dev_img" android:layout_alignParentLeft="true" android:layout_centerInParent="true" android:layout_alignParentStart="true" />
+        <ImageView android:id="@id/scaning_img" android:padding="@dimen/x10" android:focusable="true" android:clickable="true" android:layout_width="@dimen/x120" android:layout_height="@dimen/x80" android:layout_marginLeft="@dimen/x12" android:src="@mipmap/scanimg" android:layout_toRightOf="@id/setting_img" android:layout_alignTop="@id/dev_img" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <GridView android:id="@id/gridView" android:background="@color/function_list_item_whitef8" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@color/transparent" android:numColumns="2" />
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/errorLoadLayout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:layout_gravity="center" android:id="@id/loadFailedImg" android:layout_width="100.0dip" android:layout_height="100.0dip" android:layout_marginTop="100.0dip" android:src="@mipmap/load_failed" />
+            <TextView android:textSize="18.0sp" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" android:layout_marginBottom="10.0dip" android:text="@string/loadResFailed" />
+            <TextView android:textSize="14.0sp" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:text="@string/loadResFailedTip" android:layout_marginStart="50.0sp" android:layout_marginEnd="50.0sp" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/tl_tb_text_color" android:gravity="center" android:layout_gravity="center" android:id="@id/retry" android:layout_width="100.0sp" android:layout_height="40.0sp" android:text="@string/retry" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

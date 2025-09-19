@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_radius_white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <ImageView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:layout_width="@dimen/y50" android:layout_height="@dimen/y50" android:layout_marginRight="@dimen/x20" android:src="@mipmap/icon_arler_tip" />
+        <TextView android:textSize="@dimen/y50" android:textColor="#ff588cd2" android:gravity="center_vertical" android:id="@id/tv_title_name" android:layout_width="wrap_content" android:layout_height="@dimen/y120" android:text="@string/tip" />
+    </LinearLayout>
+    <View android:background="#ff588cd2" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+    <LinearLayout android:orientation="vertical" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/y250">
+        <TextView android:textSize="18.0sp" android:textColor="#ff222222" android:id="@id/tv_content" android:padding="3.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/y200" android:layout_below="@id/tv_title_name" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/btnList" android:padding="@dimen/x20" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:layout_marginBottom="@dimen/y25">
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/tb_text_color" android:gravity="center" android:id="@id/tv_close" android:background="@drawable/custom_text_bt_bg_select" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/y40" android:layout_marginRight="@dimen/y40" android:text="@string/string_arler_close" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

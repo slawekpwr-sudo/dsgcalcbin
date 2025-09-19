@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:background="@color/blue_light" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/setting_title_tx" android:textColor="@color/titleColor" android:gravity="center" android:id="@id/jishiquan" android:background="@drawable/title_bg" android:layout_width="0.0dip" android:layout_height="@dimen/title_height" android:text="@string/techcircle" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/setting_title_tx" android:textColor="@color/white" android:gravity="center" android:id="@id/xiaoxi" android:background="@drawable/title_bg" android:layout_width="0.0dip" android:layout_height="@dimen/title_height" android:text="@string/message" android:layout_weight="1.0" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/ss_content" android:background="@color/calendar_selected_range_bg" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+</LinearLayout>

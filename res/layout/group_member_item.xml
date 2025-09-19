@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:background="#ffffffff" android:paddingLeft="@dimen/x25" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/y140"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="#ff454545" android:id="@id/catalog" android:background="#ffe0e0e0" android:paddingLeft="5.0dip" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="A" android:layout_weight="1.0" />
+    <RelativeLayout android:gravity="center_vertical" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <ImageView android:id="@id/icon_img" android:layout_width="@dimen/y120" android:layout_height="@dimen/y120" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+        <TextView android:textSize="@dimen/item_text_size" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/nick_name_tv" android:paddingLeft="@dimen/x10" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toLeftOf="@id/select_chechbox" android:layout_toRightOf="@id/icon_img" />
+        <CheckBox android:id="@id/select_chechbox" android:background="@drawable/pictures_select_icon" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginRight="20.0dip" android:button="@null" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</LinearLayout>

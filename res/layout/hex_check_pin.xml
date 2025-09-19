@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/y48" android:textColor="#ff588cd2" android:gravity="center_vertical" android:id="@id/titleTv" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:text="@string/checkPin" />
+    <View android:id="@id/line" android:background="#ff588cd2" android:layout_width="fill_parent" android:layout_height="@dimen/y2" android:layout_below="@id/titleTv" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/bottom" android:layout_below="@id/line">
+        <RelativeLayout android:orientation="vertical" android:padding="@dimen/x50" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <LinearLayout android:orientation="horizontal" android:id="@id/center" android:paddingLeft="@dimen/x50" android:paddingRight="@dimen/x50" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="2.0">
+                    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                            <TextView android:typeface="monospace" android:id="@id/pintemp1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <TextView android:typeface="monospace" android:id="@id/pin1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="NC" />
+                        </LinearLayout>
+                        <View android:id="@id/pinstatus1" android:background="#ffc0c0c0" android:layout_width="wrap_content" android:layout_height="@dimen/y10" android:layout_marginLeft="@dimen/x150" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                            <TextView android:typeface="monospace" android:id="@id/pintemp2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_above="@id/pin2" />
+                            <TextView android:typeface="monospace" android:id="@id/pin2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="B0" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+                        </LinearLayout>
+                        <View android:id="@id/pinstatus2" android:background="#ffc0c0c0" android:layout_width="wrap_content" android:layout_height="@dimen/y10" android:layout_marginLeft="@dimen/x150" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                            <TextView android:typeface="monospace" android:id="@id/pintemp3" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_above="@id/pin3" android:layout_alignParentStart="true" />
+                            <TextView android:typeface="monospace" android:id="@id/pin3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="C0" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+                        </LinearLayout>
+                        <View android:id="@id/pinstatus3" android:background="#ffc0c0c0" android:layout_width="wrap_content" android:layout_height="@dimen/y10" android:layout_marginLeft="@dimen/x150" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                            <TextView android:typeface="monospace" android:id="@id/pintemp4" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_above="@id/pin4" android:layout_alignParentStart="true" />
+                            <TextView android:typeface="monospace" android:id="@id/pin4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="D0" />
+                        </LinearLayout>
+                        <View android:id="@id/pinstatus4" android:background="#ffc0c0c0" android:layout_width="wrap_content" android:layout_height="@dimen/y10" android:layout_marginLeft="@dimen/x150" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:background="@android:color/black" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <TextView android:textSize="@dimen/y48" android:textColor="@android:color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x20" android:text="1" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+                        <TextView android:textSize="@dimen/y48" android:textColor="@android:color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/x20" android:text="8" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <TextView android:textSize="@dimen/y48" android:textColor="@android:color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x20" android:text="2" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+                        <TextView android:textSize="@dimen/y48" android:textColor="@android:color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/x20" android:text="7" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <TextView android:textSize="@dimen/y48" android:textColor="@android:color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/x20" android:text="6" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+                        <TextView android:textSize="@dimen/y48" android:textColor="@android:color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x20" android:text="3" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <TextView android:textSize="@dimen/y48" android:textColor="@android:color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x20" android:text="4" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+                        <TextView android:textSize="@dimen/y48" android:textColor="@android:color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/x20" android:text="5" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="2.0">
+                    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <LinearLayout android:gravity="left" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                            <TextView android:typeface="monospace" android:id="@id/pintemp8" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_above="@id/pin8" />
+                            <TextView android:typeface="monospace" android:id="@id/pin8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="H0" />
+                        </LinearLayout>
+                        <View android:id="@id/pinstatus8" android:background="#ffc0c0c0" android:layout_width="wrap_content" android:layout_height="@dimen/y10" android:layout_marginRight="@dimen/x150" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <LinearLayout android:gravity="left" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                            <TextView android:typeface="monospace" android:id="@id/pintemp7" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_above="@id/pin7" />
+                            <TextView android:typeface="monospace" android:id="@id/pin7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="G0" />
+                        </LinearLayout>
+                        <View android:id="@id/pinstatus7" android:background="#ffc0c0c0" android:layout_width="wrap_content" android:layout_height="@dimen/y10" android:layout_marginRight="@dimen/x150" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <LinearLayout android:gravity="left" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                            <TextView android:typeface="monospace" android:id="@id/pintemp6" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_above="@id/pin6" />
+                            <TextView android:typeface="monospace" android:id="@id/pin6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="F0" />
+                        </LinearLayout>
+                        <View android:id="@id/pinstatus6" android:background="#ffc0c0c0" android:layout_width="wrap_content" android:layout_height="@dimen/y10" android:layout_marginRight="@dimen/x150" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                        <LinearLayout android:gravity="left" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                            <TextView android:id="@id/pintemp5" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <TextView android:typeface="monospace" android:id="@id/pin5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="E0" />
+                        </LinearLayout>
+                        <View android:id="@id/pinstatus5" android:background="#ffc0c0c0" android:layout_width="wrap_content" android:layout_height="@dimen/y10" android:layout_marginRight="@dimen/x150" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </RelativeLayout>
+        <RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="2.0">
+            <LinearLayout android:orientation="vertical" android:id="@id/ttt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <View android:layout_gravity="center" android:background="#ffc0c0c0" android:layout_width="@dimen/x150" android:layout_height="@dimen/y10" />
+                    <TextView android:textColor="@color/textViewColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x20" android:text="@string/emptyFeet" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <View android:layout_gravity="center" android:background="#ffff0000" android:layout_width="@dimen/x150" android:layout_height="@dimen/y10" />
+                    <TextView android:textColor="@color/textViewColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x20" android:text="@string/poorContact" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <View android:layout_gravity="center" android:background="#ff7cfc00" android:layout_width="@dimen/x150" android:layout_height="@dimen/y10" />
+                    <TextView android:textColor="@color/textViewColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x20" android:text="@string/reliableWelding" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <View android:layout_gravity="center" android:background="#ffffd700" android:layout_width="@dimen/x150" android:layout_height="@dimen/y10" />
+                    <TextView android:textColor="@color/textViewColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x20" android:text="@string/notice" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/tip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:textColor="@android:color/holo_red_light" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/unfindDevice" />
+                    <TextView android:textColor="@android:color/holo_red_light" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/careful" />
+                    <TextView android:textColor="@android:color/holo_red_light" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/tip1" />
+                    <TextView android:textColor="@android:color/holo_red_light" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/tip2" />
+                    <TextView android:textColor="@android:color/holo_red_light" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/tip3" />
+                    <TextView android:textColor="@android:color/holo_red_light" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/tip4" />
+                </LinearLayout>
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/bottom" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:layout_alignParentBottom="true">
+        <Button android:textSize="@dimen/y48" android:textColor="#ffffffff" android:id="@id/cancelBtn" android:background="#ff477cb3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/cancel" android:layout_weight="1.0" />
+        <View android:background="#ff588cd2" android:layout_width="@dimen/x2" android:layout_height="fill_parent" />
+        <Button android:textSize="@dimen/y48" android:textColor="#ffffffff" android:id="@id/continueBtn" android:background="#ff477cb3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/sure" android:layout_weight="1.0" />
+    </LinearLayout>
+</RelativeLayout>

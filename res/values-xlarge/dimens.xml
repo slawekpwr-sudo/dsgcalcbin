@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="dimen" name="abc_dialog_fixed_width_major">50.0%</item>
+    <item type="dimen" name="abc_dialog_fixed_width_minor">70.00001%</item>
+    <item type="dimen" name="abc_dialog_min_width_major">45.000004%</item>
+    <item type="dimen" name="abc_dialog_min_width_minor">72.0%</item>
+    <dimen name="btn_text_size">24.0sp</dimen>
+    <dimen name="func_item_grid_view_height">170.0dip</dimen>
+    <dimen name="func_item_grid_view_width">170.0dip</dimen>
+    <dimen name="func_item_text_size">22.0sp</dimen>
+    <dimen name="hex_edit_content_text_size">26.0sp</dimen>
+    <dimen name="hex_menu_height">45.0dip</dimen>
+    <dimen name="hex_menu_text_size">22.0sp</dimen>
+    <dimen name="list_item_detail_img_width">40.0dip</dimen>
+    <dimen name="list_item_divider_height">4.0dip</dimen>
+    <dimen name="list_item_height">65.0dip</dimen>
+    <dimen name="list_item_paddingEnd">24.0dip</dimen>
+    <dimen name="list_item_paddingStart">24.0dip</dimen>
+    <dimen name="list_item_text_size">22.0sp</dimen>
+</resources>

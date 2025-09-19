@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/edit_text_bg" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/y40" android:gravity="center_vertical" android:id="@id/WPA_WPA2" android:layout_width="fill_parent" android:layout_height="@dimen/y120" android:text="@string/WPA_WPA2" />
+    <View android:background="@color/backgroundColor" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+    <TextView android:textSize="@dimen/y40" android:gravity="center_vertical" android:id="@id/WEP" android:layout_width="fill_parent" android:layout_height="@dimen/y120" android:text="@string/WEP" />
+    <View android:background="@color/backgroundColor" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+    <TextView android:textSize="@dimen/y40" android:gravity="center_vertical" android:id="@id/OPEN" android:layout_width="fill_parent" android:layout_height="@dimen/y120" android:text="@string/OPEN" />
+    <View android:background="@color/backgroundColor" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+</LinearLayout>

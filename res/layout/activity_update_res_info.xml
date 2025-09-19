@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_radius_white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="horizontal" android:id="@id/title" android:background="@drawable/title_bg" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="@dimen/y48" android:typeface="sans" android:textStyle="normal" android:textColor="@color/titleColor" android:id="@id/title_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/titleResUpdate" android:layout_weight="1.0" android:layout_centerInParent="true" />
+        <TextView android:textSize="@dimen/y48" android:textColor="@android:color/white" android:id="@id/close_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/close" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+        <TextView android:textSize="@dimen/y48" android:textColor="@android:color/white" android:id="@id/updateBtn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/update" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <ListView android:id="@id/res_update_listview" android:background="@android:color/white" android:scrollbars="none" android:fadingEdge="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scrollingCache="false" android:cacheColorHint="#00000000" android:divider="#ffc9c8cd" android:dividerHeight="0.5dip" />
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/setting_layout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/app_default_topbar" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/tl_tb_text_color" android:gravity="center" android:id="@id/apk" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginBottom="1.0dip" android:text="@string/checkUpdate" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/tl_tb_text_color" android:gravity="center" android:id="@id/apkInstall" android:background="@android:color/white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginBottom="1.0dip" android:text="@string/apkInstall" />
+    <TextView android:textSize="16.0sp" android:gravity="start|center" android:id="@id/apkDir" android:background="@android:color/white" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="40.0dip" android:paddingStart="10.0dip" android:paddingEnd="10.0dip" />
+    <LinearLayout android:orientation="vertical" android:background="@drawable/bg_radius_white_gray" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:layout_marginStart="10.0dip" android:layout_marginEnd="10.0dip">
+        <TextView android:textSize="18.0sp" android:textColor="@color/custom_background_today" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dip" android:text="@string/updateTip" />
+        <TextView android:textSize="14.0sp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/updateTipInfo" />
+    </LinearLayout>
+</LinearLayout>

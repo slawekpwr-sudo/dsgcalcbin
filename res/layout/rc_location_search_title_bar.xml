@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="#ff0195ff" android:layout_width="fill_parent" android:layout_height="48.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/rc_iv_press_back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/rc_ext_back" />
+    <View android:background="#ff0083e0" android:layout_width="1.0dip" android:layout_height="24.0dip" android:layout_marginTop="12.0dip" android:layout_marginBottom="12.0dip" />
+    <EditText android:textSize="16.0sp" android:textColor="#ffffffff" android:textColorHint="#ff8ed0ff" android:id="@id/rc_et_search" android:background="@drawable/rc_ext_bg_edit_text_white" android:focusableInTouchMode="true" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:hint="@string/rc_ext_search" android:maxLines="1" android:drawableLeft="@drawable/rc_search_icon" android:drawableRight="@drawable/rc_ext_search_cancel" android:drawablePadding="8.0dip" android:layout_weight="1.0" android:inputType="textNoSuggestions" android:imeOptions="actionSearch" android:imeActionLabel="" />
+</LinearLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/select_tech_layout" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/app_default_topbar" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:background="@drawable/edit_text_bg" android:layout_width="fill_parent" android:layout_height="40.0dip">
+            <TextView android:textSize="16.0sp" android:textColor="@color/tv_btn_b_w" android:gravity="center" android:layout_gravity="center" android:id="@id/zoneTextView" android:focusable="true" android:clickable="true" android:layout_width="50.0dip" android:layout_height="fill_parent" android:text="@string/defaultZone" android:onClick="onCountyZone" android:layout_alignParentStart="true" />
+            <SearchView android:textSize="16.0sp" android:id="@id/searchView" android:layout_width="fill_parent" android:layout_height="fill_parent" android:iconifiedByDefault="false" android:queryHint="@string/search" android:layout_toEndOf="@id/zoneTextView" />
+        </RelativeLayout>
+        <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/searchResult" android:layout_marginStart="8.0dip" />
+        <FrameLayout android:background="@color/white" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ListView android:id="@id/listView" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </FrameLayout>
+    </LinearLayout>
+</LinearLayout>

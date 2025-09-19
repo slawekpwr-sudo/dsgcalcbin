@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/login_layout" android:background="#ff28588a" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/app_default_topbar" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <TextView android:textSize="@dimen/item_text_size" android:gravity="center" android:id="@id/vCodeTV" android:background="@drawable/setting_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/vCodeLogin" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/item_text_size" android:gravity="center" android:id="@id/pswTv" android:background="@drawable/setting_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/pswLogin" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/item_text_size" android:gravity="center" android:id="@id/devTv" android:background="@drawable/setting_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/devCodeLogin" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/item_text_size" android:gravity="center" android:id="@id/forgetPswTv" android:background="@drawable/setting_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/forgotPsw" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/item_text_size" android:gravity="center" android:background="@drawable/setting_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/register" android:layout_weight="1.0" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/contain" android:background="#fff0eff5" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

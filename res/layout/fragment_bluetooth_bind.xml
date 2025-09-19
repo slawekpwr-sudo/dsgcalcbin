@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/setting_wifi_layout" android:background="#f71a395a" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="left|center" android:background="@drawable/title_bg" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <ImageView android:id="@id/setting_back" android:background="@drawable/back_bg" android:layout_width="@dimen/x140" android:layout_height="@dimen/x70" android:src="@mipmap/ccdp_backward" android:layout_centerVertical="true" android:onClick="onClickBackImg" />
+        <TextView android:textSize="@dimen/y48" android:textColor="#ffffffff" android:id="@id/activity_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bluetoothBind" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/y40" android:textColor="@color/textViewColor" android:gravity="top" android:id="@id/bind_device_tv" android:background="#fff0eff5" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/bindDeviceName" />
+        <TextView android:textSize="@dimen/y40" android:textColor="@android:color/holo_red_light" android:gravity="center_vertical" android:id="@id/dev_name_tv" android:paddingLeft="24.0dip" android:layout_width="fill_parent" android:layout_height="48.0dip" android:text="@string/unBind" android:layout_alignBottom="@id/bind_device_tv" />
+    </LinearLayout>
+    <RelativeLayout android:orientation="vertical" android:background="#fff0eff5" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <RelativeLayout android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/y40" android:textColor="@color/textViewColor" android:id="@id/textView" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/selectDeviceList" android:layout_alignParentLeft="true" />
+            <ImageView android:id="@id/loadingImageView" android:background="@drawable/progress_round" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dip" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <ListView android:id="@id/dev_lv" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_above="@id/layoutaaaa" android:layout_below="@id/title" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/layoutaaaa" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/y50" android:layout_alignParentBottom="true">
+            <TextView android:textSize="@dimen/y48" android:textColor="@color/textviewblue" android:gravity="center" android:id="@id/jumpTv" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/nextStep" android:layout_weight="1.0" android:layout_centerInParent="true" />
+            <TextView android:textSize="@dimen/y48" android:textColor="@color/calendar_selected_day_bg" android:gravity="center" android:id="@id/finishTv" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/jump" android:layout_weight="1.0" android:onClick="onClickJumpStep" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

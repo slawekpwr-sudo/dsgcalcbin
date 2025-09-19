@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/create_group_member_layout" android:background="#ff28588a" android:focusable="true" android:focusableInTouchMode="true" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="horizontal" android:id="@id/title" android:background="@drawable/title_bg" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/title_height">
+        <TextView android:textSize="@dimen/setting_title_tx" android:textColor="@android:color/white" android:gravity="center" android:id="@id/title_tv" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/createGroup" android:layout_weight="1.0" android:onClick="onClick" />
+        <ImageView android:id="@id/setting_img" android:background="@drawable/back_bg" android:layout_width="@dimen/back_width" android:layout_height="@dimen/back_height" android:src="@drawable/setting_d_backward" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+        <TextView android:textSize="@dimen/item_text_size" android:textColor="@android:color/white" android:gravity="center" android:id="@id/sumbit" android:background="@drawable/back_bg" android:layout_width="@dimen/back_width" android:layout_height="@dimen/back_height" android:text="@string/sure" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:background="#ffededf3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="9.0">
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:background="@android:color/white" android:paddingLeft="@dimen/x25" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+            <TextView android:textSize="@dimen/item_text_size" android:textColor="#ff333333" android:gravity="center_vertical" android:background="@android:color/white" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/groupName" />
+            <EditText android:textSize="@dimen/y44" android:textColor="#ff333333" android:id="@id/group_name_et" android:background="@drawable/edit_text_bg" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="@dimen/x8" />
+        </LinearLayout>
+        <RelativeLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:background="@android:color/white" android:paddingLeft="@dimen/x25" android:paddingRight="@dimen/x25" android:layout_width="fill_parent" android:layout_height="@dimen/y120" android:layout_marginTop="2.0dip">
+            <TextView android:textSize="@dimen/item_text_size" android:textColor="#ff333333" android:gravity="center_vertical" android:id="@id/gourp_tab_tv" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/groupIcon" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/icon_img" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_toRightOf="@id/gourp_tab_tv" />
+            <Button android:textSize="@dimen/item_text_size" android:textColor="#ffe6e6e6" android:id="@id/icon_select_bt" android:background="@drawable/select_bt" android:layout_width="@dimen/back_width" android:layout_height="@dimen/y90" android:text="@string/select" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <TextView android:textSize="@dimen/item_text_size" android:textColor="#ff999999" android:gravity="center" android:paddingLeft="@dimen/x25" android:layout_width="wrap_content" android:layout_height="@dimen/y80" android:text="@string/groupMember" />
+        <ListView android:id="@id/friend_list" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent" android:divider="#ffededf3" android:dividerHeight="1.0dip" android:headerDividersEnabled="true" />
+    </LinearLayout>
+</LinearLayout>

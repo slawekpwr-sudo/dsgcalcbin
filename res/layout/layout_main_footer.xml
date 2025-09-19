@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/layoutFooter" android:background="@color/colorStatusBar" android:layout_width="fill_parent" android:layout_height="@dimen/y180" android:layout_alignParentBottom="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RadioGroup android:orientation="horizontal" android:id="@id/group" android:background="@drawable/title_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" android:layout_alignParentStart="true">
+        <RadioButton android:id="@id/foot_bar_home" android:checked="true" android:text="CCDP" android:drawableTop="@drawable/widget_bar_home_bg" style="@style/main_footer_bar_radio" />
+        <RadioButton android:id="@id/foot_bar_im" android:text="@string/techcircle" android:drawableTop="@drawable/widget_bar_im_bg" style="@style/main_footer_bar_radio" />
+        <RadioButton android:id="@id/foot_bar_interest" android:text="@string/message" android:drawableTop="@drawable/widget_bar_interest_bg" style="@style/main_footer_bar_radio" />
+        <RadioButton android:id="@id/main_footbar_user" android:text="@string/mine" android:drawableTop="@drawable/widget_bar_user_bg" style="@style/main_footer_bar_radio" />
+    </RadioGroup>
+</RelativeLayout>

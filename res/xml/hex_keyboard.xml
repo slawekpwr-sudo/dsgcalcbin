@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Keyboard android:keyWidth="100.0%p" android:keyHeight="50.0dip" android:horizontalGap="0.0dip" android:verticalGap="0.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Row>
+        <Key android:codes="0" android:keyEdgeFlags="left" android:keyLabel="0" />
+        <Key android:codes="1" android:keyLabel="1" />
+        <Key android:codes="2" android:keyLabel="2" />
+        <Key android:codes="3" android:keyLabel="3" />
+        <Key android:codes="4" android:keyLabel="4" />
+        <Key android:codes="5" android:keyLabel="5" />
+        <Key android:codes="6" android:keyLabel="6" />
+        <Key android:codes="7" android:keyLabel="7" />
+        <Key android:codes="-4" android:keyLabel="@string/key_delete" />
+        <Key android:codes="-11" android:isRepeatable="true" android:keyLabel="↑" />
+        <Key android:codes="-3" android:keyEdgeFlags="right" android:keyLabel="@string/key_done" />
+    </Row>
+    <Row>
+        <Key android:codes="8" android:keyLabel="8" />
+        <Key android:codes="9" android:keyLabel="9" />
+        <Key android:codes="10" android:keyLabel="A" />
+        <Key android:codes="11" android:keyLabel="B" />
+        <Key android:codes="12" android:keyLabel="C" />
+        <Key android:codes="13" android:keyLabel="D" />
+        <Key android:codes="14" android:keyLabel="E" />
+        <Key android:codes="15" android:keyLabel="F" />
+        <Key android:codes="-1" android:isRepeatable="true" android:keyLabel="←" />
+        <Key android:codes="-12" android:isRepeatable="true" android:keyLabel="↓" />
+        <Key android:codes="-2" android:isRepeatable="true" android:keyLabel="→" />
+    </Row>
+</Keyboard>

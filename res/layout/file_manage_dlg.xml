@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/setting_title_tx" android:textColor="#ff588cd2" android:gravity="center_vertical" android:id="@id/title_tv" android:paddingLeft="@dimen/x20" android:layout_width="wrap_content" android:layout_height="@dimen/y160" android:layout_marginRight="@dimen/x20" android:text="@string/loadtemp" />
+        <ImageView android:layout_gravity="center" android:id="@id/loadingImageView" android:background="@drawable/progress_round" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <View android:background="#ff588cd2" android:layout_width="fill_parent" android:layout_height="@dimen/y2" /> > <LinearLayout android:orientation="horizontal" android:padding="@dimen/x20" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:id="@id/fsdTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/curDir" />
+        <TextView android:id="@id/cfilepath_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/fileNameLayout" android:padding="@dimen/x20" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:id="@id/fsdFile" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/selectFile" />
+        <TextView android:id="@id/fsdFileValue" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <View android:background="#ff588cd2" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ListView android:id="@id/filelist" android:background="@android:color/white" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/bottom" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/bottom" android:layout_width="fill_parent" android:layout_height="@dimen/y150" android:layout_alignParentBottom="true">
+            <TextView android:textSize="@dimen/setting_title_tx" android:gravity="center" android:id="@id/back_tv" android:background="@drawable/text_button" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/preLevel" android:layout_weight="1.0" />
+            <View android:layout_width="@dimen/y1" android:layout_height="fill_parent" />
+            <TextView android:textSize="@dimen/setting_title_tx" android:gravity="center" android:id="@id/close_btn" android:background="@drawable/text_button" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/close" android:layout_weight="1.0" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

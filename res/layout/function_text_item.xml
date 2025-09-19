@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/func_item_list_view_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_help" android:layout_width="wrap_content" android:layout_height="fill_parent" android:minHeight="@dimen/func_item_list_view_height" android:layout_alignTop="@id/text" android:layout_alignBottom="@id/text" android:layout_alignParentEnd="true">
+        <View android:id="@id/splitLine" android:background="@color/blueGray" android:layout_width="1.0dip" android:layout_height="30.0dip" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:layout_marginStart="3.0dip" android:layout_marginEnd="3.0dip" />
+        <TextView android:textSize="@dimen/func_item_text_size" android:textColor="@color/tv_btn_b_w_2" android:gravity="center" android:id="@id/tv_help" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="60.0dip" android:minHeight="@dimen/func_item_list_view_height" android:text="@string/help" android:textAlignment="center" android:layout_marginEnd="8.0dip" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/func_item_text_size" android:ellipsize="end" android:gravity="start|center" android:id="@id/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/func_item_list_view_height" android:text="test" android:maxLines="3" android:singleLine="false" android:layout_toLeftOf="@id/ll_help" android:layout_marginStart="8.0dip" android:layout_alignStart="@id/ll_help" android:layout_alignParentStart="true" />
+</RelativeLayout>

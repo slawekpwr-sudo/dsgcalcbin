@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="#ffffffff" android:id="@id/loadSizeTextView" android:layout_width="fill_parent" android:layout_height="wrap_content" android:textAlignment="textEnd" android:paddingStart="24.0dip" android:paddingEnd="24.0dip" />
+    <ProgressBar android:id="@id/progressBar" android:layout_width="fill_parent" android:layout_height="5.0dip" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip" android:max="100" android:progress="0" android:progressDrawable="@drawable/load_bar_splash_color" android:layout_marginStart="24.0dip" android:layout_marginEnd="24.0dip" style="?android:progressBarStyleHorizontal" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="24.0dip" android:layout_marginEnd="24.0dip">
+        <TextView android:textColor="#ffffffff" android:id="@id/msgTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:textAlignment="textStart" />
+        <TextView android:textColor="#ffffffff" android:id="@id/percentTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:textAlignment="textEnd" />
+    </LinearLayout>
+</LinearLayout>

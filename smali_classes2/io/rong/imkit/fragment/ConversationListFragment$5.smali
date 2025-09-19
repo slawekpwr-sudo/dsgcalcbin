@@ -1,0 +1,159 @@
+.class Lio/rong/imkit/fragment/ConversationListFragment$5;
+.super Lio/rong/imlib/RongIMClient$ResultCallback;
+.source "ConversationListFragment.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lio/rong/imkit/fragment/ConversationListFragment;->syncUnreadCount()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lio/rong/imlib/RongIMClient$ResultCallback<",
+        "Ljava/lang/Integer;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lio/rong/imkit/fragment/ConversationListFragment;
+
+.field final synthetic val$first:I
+
+.field final synthetic val$last:I
+
+.field final synthetic val$position:I
+
+.field final synthetic val$uiConversation:Lio/rong/imkit/model/UIConversation;
+
+
+# direct methods
+.method constructor <init>(Lio/rong/imkit/fragment/ConversationListFragment;Lio/rong/imkit/model/UIConversation;III)V
+    .locals 0
+
+    .line 565
+    iput-object p1, p0, Lio/rong/imkit/fragment/ConversationListFragment$5;->this$0:Lio/rong/imkit/fragment/ConversationListFragment;
+
+    iput-object p2, p0, Lio/rong/imkit/fragment/ConversationListFragment$5;->val$uiConversation:Lio/rong/imkit/model/UIConversation;
+
+    iput p3, p0, Lio/rong/imkit/fragment/ConversationListFragment$5;->val$position:I
+
+    iput p4, p0, Lio/rong/imkit/fragment/ConversationListFragment$5;->val$first:I
+
+    iput p5, p0, Lio/rong/imkit/fragment/ConversationListFragment$5;->val$last:I
+
+    invoke-direct {p0}, Lio/rong/imlib/RongIMClient$ResultCallback;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onError(Lio/rong/imlib/RongIMClient$ErrorCode;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public onSuccess(Ljava/lang/Integer;)V
+    .locals 4
+
+    .line 568
+    iget-object v0, p0, Lio/rong/imkit/fragment/ConversationListFragment$5;->val$uiConversation:Lio/rong/imkit/model/UIConversation;
+
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p1
+
+    invoke-virtual {v0, p1}, Lio/rong/imkit/model/UIConversation;->setUnReadMessageCount(I)V
+
+    .line 569
+    iget p1, p0, Lio/rong/imkit/fragment/ConversationListFragment$5;->val$position:I
+
+    iget v0, p0, Lio/rong/imkit/fragment/ConversationListFragment$5;->val$first:I
+
+    if-lt p1, v0, :cond_0
+
+    iget v0, p0, Lio/rong/imkit/fragment/ConversationListFragment$5;->val$last:I
+
+    if-gt p1, v0, :cond_0
+
+    .line 570
+    iget-object p1, p0, Lio/rong/imkit/fragment/ConversationListFragment$5;->this$0:Lio/rong/imkit/fragment/ConversationListFragment;
+
+    invoke-static {p1}, Lio/rong/imkit/fragment/ConversationListFragment;->access$300(Lio/rong/imkit/fragment/ConversationListFragment;)Lio/rong/imkit/widget/adapter/ConversationListAdapter;
+
+    move-result-object p1
+
+    iget v0, p0, Lio/rong/imkit/fragment/ConversationListFragment$5;->val$position:I
+
+    iget-object v1, p0, Lio/rong/imkit/fragment/ConversationListFragment$5;->this$0:Lio/rong/imkit/fragment/ConversationListFragment;
+
+    invoke-static {v1}, Lio/rong/imkit/fragment/ConversationListFragment;->access$900(Lio/rong/imkit/fragment/ConversationListFragment;)Landroid/widget/ListView;
+
+    move-result-object v1
+
+    iget v2, p0, Lio/rong/imkit/fragment/ConversationListFragment$5;->val$position:I
+
+    iget-object v3, p0, Lio/rong/imkit/fragment/ConversationListFragment$5;->this$0:Lio/rong/imkit/fragment/ConversationListFragment;
+
+    invoke-static {v3}, Lio/rong/imkit/fragment/ConversationListFragment;->access$900(Lio/rong/imkit/fragment/ConversationListFragment;)Landroid/widget/ListView;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Landroid/widget/ListView;->getFirstVisiblePosition()I
+
+    move-result v3
+
+    sub-int/2addr v2, v3
+
+    iget-object v3, p0, Lio/rong/imkit/fragment/ConversationListFragment$5;->this$0:Lio/rong/imkit/fragment/ConversationListFragment;
+
+    invoke-static {v3}, Lio/rong/imkit/fragment/ConversationListFragment;->access$900(Lio/rong/imkit/fragment/ConversationListFragment;)Landroid/widget/ListView;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Landroid/widget/ListView;->getHeaderViewsCount()I
+
+    move-result v3
+
+    add-int/2addr v2, v3
+
+    invoke-virtual {v1, v2}, Landroid/widget/ListView;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lio/rong/imkit/fragment/ConversationListFragment$5;->this$0:Lio/rong/imkit/fragment/ConversationListFragment;
+
+    invoke-static {v2}, Lio/rong/imkit/fragment/ConversationListFragment;->access$900(Lio/rong/imkit/fragment/ConversationListFragment;)Landroid/widget/ListView;
+
+    move-result-object v2
+
+    invoke-virtual {p1, v0, v1, v2}, Lio/rong/imkit/widget/adapter/ConversationListAdapter;->getView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
+
+    .line 572
+    :cond_0
+    iget-object p1, p0, Lio/rong/imkit/fragment/ConversationListFragment$5;->this$0:Lio/rong/imkit/fragment/ConversationListFragment;
+
+    invoke-virtual {p1}, Lio/rong/imkit/fragment/ConversationListFragment;->onUnreadCountChanged()V
+
+    return-void
+.end method
+
+.method public bridge synthetic onSuccess(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 565
+    check-cast p1, Ljava/lang/Integer;
+
+    invoke-virtual {p0, p1}, Lio/rong/imkit/fragment/ConversationListFragment$5;->onSuccess(Ljava/lang/Integer;)V
+
+    return-void
+.end method

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0sp" android:gravity="center" android:id="@id/vincode_number" android:paddingLeft="@dimen/x20" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/y100" />
+    <ImageView android:background="@color/black" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+    <RelativeLayout android:orientation="horizontal" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/item_vincode_bsx_first" android:paddingLeft="@dimen/x20" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/item_vincode_bsx" android:paddingRight="@dimen/x20" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <ImageView android:background="@color/black" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+    <RelativeLayout android:orientation="horizontal" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:id="@id/item_vincode_hcz_first" android:paddingLeft="@dimen/x20" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:id="@id/item_vincode_hcz" android:paddingRight="@dimen/x20" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <ImageView android:background="@color/black" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+    <RelativeLayout android:orientation="horizontal" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:id="@id/item_vincode_scrq_first" android:paddingLeft="@dimen/x20" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:id="@id/item_vincode_scrq" android:paddingRight="@dimen/x20" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <ImageView android:background="@color/black" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+    <RelativeLayout android:orientation="horizontal" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:id="@id/item_vincode_ktlqj_first" android:paddingLeft="@dimen/x20" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:id="@id/item_vincode_ktlqj" android:paddingRight="@dimen/x20" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <ImageView android:background="@color/black" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+    <RelativeLayout android:orientation="horizontal" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:id="@id/item_vincode_wktlqj_first" android:paddingLeft="@dimen/x20" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:id="@id/item_vincode_wktlqj" android:paddingRight="@dimen/x20" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <ImageView android:background="@color/black" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+    <RelativeLayout android:orientation="horizontal" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:id="@id/item_vincode_xh_first" android:paddingLeft="@dimen/x20" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:id="@id/item_vincode_xh" android:paddingRight="@dimen/x20" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <ImageView android:background="@color/black" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+    <RelativeLayout android:orientation="horizontal" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:id="@id/item_vincode_yq_first" android:paddingLeft="@dimen/x20" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:id="@id/item_vincode_yq" android:paddingRight="@dimen/x20" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <ImageView android:background="@color/black" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+    <RelativeLayout android:orientation="horizontal" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:id="@id/item_vincode_fxp_first" android:paddingLeft="@dimen/x20" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:id="@id/item_vincode_fxp" android:paddingRight="@dimen/x20" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <ImageView android:background="@color/black" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+    <RelativeLayout android:orientation="horizontal" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:id="@id/item_vincode_js_first" android:paddingLeft="@dimen/x20" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:id="@id/item_vincode_js" android:paddingRight="@dimen/x20" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <ImageView android:background="@color/black" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+    <RelativeLayout android:orientation="horizontal" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:id="@id/item_vincode_sc_first" android:paddingLeft="@dimen/x20" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textViewColor" android:gravity="center_vertical" android:id="@id/item_vincode_sc" android:paddingRight="@dimen/x20" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <ImageView android:background="@color/black" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+</LinearLayout>

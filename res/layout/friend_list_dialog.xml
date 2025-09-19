@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/userBackgroundColor" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yanhua.femv2.ui.SearchEditText android:id="@id/filter_edit" style="@style/editTextStyle" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/groupSelect" android:layout_width="fill_parent" android:layout_height="@dimen/y180" android:paddingStart="5.0dip" android:paddingEnd="5.0dip">
+        <ImageView android:layout_gravity="center" android:background="@mipmap/group_chat" android:visibility="visible" android:layout_width="@dimen/icon_size" android:layout_height="@dimen/icon_size" />
+        <TextView android:textSize="@dimen/item_text_size" android:textColor="#ff333333" android:gravity="start|center" android:layout_gravity="center_vertical" android:id="@id/nick_name_tv" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/groupList" android:layout_weight="1.0" android:paddingStart="2.0dip" android:paddingEnd="2.0dip" />
+    </LinearLayout>
+    <ListView android:id="@id/friend_list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:divider="@color/backgroundColor" android:dividerHeight="@dimen/y1" />
+</LinearLayout>

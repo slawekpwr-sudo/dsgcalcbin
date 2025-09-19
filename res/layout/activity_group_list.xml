@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/group_list_layout" android:background="#ff1a395a" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="horizontal" android:id="@id/title" android:background="@drawable/title_bg" android:padding="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/title_height">
+        <TextView android:textSize="@dimen/setting_title_tx" android:textColor="#ffffffff" android:gravity="center" android:id="@id/title_tv" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/groupList" android:layout_weight="1.0" android:onClick="onClick" />
+        <ImageView android:id="@id/setting_img" android:background="@drawable/back_bg" android:layout_width="@dimen/back_width" android:layout_height="@dimen/back_height" android:src="@drawable/setting_d_backward" android:layout_alignParentLeft="true" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/add_group_img" android:background="@drawable/back_bg" android:layout_width="@dimen/back_width" android:layout_height="@dimen/back_height" android:src="@mipmap/add" android:layout_alignTop="@id/setting_img" android:layout_alignParentRight="true" android:onClick="onClick" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:background="#ffededf3" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ExpandableListView android:id="@id/group_list" android:layout_width="fill_parent" android:layout_height="fill_parent" android:divider="#ffededf3" android:dividerHeight="1.0dip" />
+    </LinearLayout>
+</LinearLayout>

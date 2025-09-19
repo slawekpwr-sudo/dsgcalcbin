@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/layou1" android:background="@color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:orientation="vertical" android:id="@id/layou2" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/advertisementbackground" android:clickable="true" android:layout_width="wrap_content" android:layout_height="fill_parent" android:scaleType="centerInside" android:adjustViewBounds="true" />
+        <TextView android:textSize="@dimen/y40" android:textColor="@android:color/white" android:layout_gravity="right|top" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/x30" android:text="@string/advertisement_time" />
+        <LinearLayout android:layout_gravity="right|bottom" android:background="@color/transparentselect" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/y40" android:textColor="@android:color/white" android:gravity="center" android:id="@id/jump" android:background="@drawable/jumpselect" android:layout_width="@dimen/x250" android:layout_height="@dimen/y250" android:text="@string/advertisement_jump" />
+        </LinearLayout>> </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <TextView android:textSize="@dimen/y48" android:textColor="#ffffffff" android:gravity="center" android:id="@id/activity_title" android:background="@drawable/title_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/bluetoothInit" android:layout_alignParentTop="true" />
+        <ImageView android:layout_gravity="left|center" android:id="@id/setting_back" android:background="@drawable/back_bg" android:focusable="true" android:clickable="true" android:layout_width="@dimen/x140" android:layout_height="@dimen/x70" android:src="@mipmap/ccdp_backward" android:onClick="onClickBackImg" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/y48" android:id="@id/tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x100" android:layout_marginTop="@dimen/y300" android:text="@string/initDevTip" android:layout_alignParentLeft="true" />
+    <pl.droidsonroids.gif.GifImageView android:id="@id/settingdev" android:layout_width="@dimen/x750" android:layout_height="@dimen/x750" android:layout_marginTop="@dimen/y50" android:src="@mipmap/settingdev" android:layout_below="@id/tip" android:layout_centerInParent="true" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/y50" android:layout_alignParentBottom="true">
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textviewblue" android:gravity="center" android:id="@id/nextStepTv" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/nextStep" android:layout_weight="1.0" android:layout_centerInParent="true" android:onClick="nextStep" />
+        <TextView android:textSize="@dimen/y48" android:textColor="@color/textviewblue" android:gravity="center" android:id="@id/jumpTv" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/jump" android:layout_weight="1.0" android:onClick="jumpStep" />
+    </LinearLayout>
+</RelativeLayout>

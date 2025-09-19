@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#fff0eff5" android:paddingLeft="@dimen/x10" android:paddingTop="@dimen/y100" android:paddingRight="@dimen/x10" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditText android:textSize="@dimen/item_text_size" android:id="@id/phone_nuber_et" android:background="@drawable/bg_radius_white" android:paddingLeft="@dimen/x10" android:layout_width="fill_parent" android:layout_height="@dimen/y120" android:hint="@string/loginaccount" />
+    <TextView android:textSize="@dimen/item_text_size" android:gravity="center_vertical" android:id="@id/nuber" android:background="@android:color/transparent" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/y80" android:text="请输入正确的手机号码" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/y120" android:layout_marginTop="@dimen/y80">
+        <EditText android:textSize="@dimen/item_text_size" android:id="@id/v_et" android:background="@drawable/bg_radius_white" android:paddingLeft="@dimen/x10" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginRight="@dimen/x10" android:hint="@string/devloginTip" android:maxLength="4" android:phoneNumber="true" android:layout_weight="1.0" />
+    </LinearLayout>
+    <Button android:textSize="@dimen/item_text_size" android:id="@id/login_bt" android:layout_width="fill_parent" android:layout_height="@dimen/y120" android:layout_marginTop="@dimen/y100" android:text="@string/login" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/y80">
+        <CheckBox android:id="@id/agreed_chb" android:background="@drawable/pictures_select_icon" android:layout_width="@dimen/y50" android:layout_height="@dimen/y50" android:checked="true" android:button="@null" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+        <TextView android:textSize="@dimen/item_text_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:text="@string/readAndAgree" />
+        <TextView android:textSize="@dimen/item_text_size" android:textColor="#ff00adee" android:id="@id/pro_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="@string/licenseprotocol" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:id="@id/progressBar1" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="5.0dip" android:progressDrawable="@drawable/pageprogressbar_bg" style="?android:progressBarStyleHorizontal" />
+    <FrameLayout android:id="@id/webViewFullScreenContainer" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <wendu.dsbridge.DWebView android:id="@id/web" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/errorLoadLayout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <ImageView android:layout_gravity="center" android:id="@id/loadFailedImg" android:layout_width="100.0dip" android:layout_height="100.0dip" android:layout_marginTop="100.0dip" android:src="@mipmap/load_failed" />
+            <TextView android:textSize="18.0sp" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" android:layout_marginBottom="10.0dip" android:text="@string/loadResFailed" />
+            <TextView android:textSize="14.0sp" android:gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:text="@string/loadResFailedTip" android:layout_marginStart="50.0sp" android:layout_marginEnd="50.0sp" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/tl_tb_text_color" android:gravity="center" android:layout_gravity="center" android:id="@id/retry" android:layout_width="100.0sp" android:layout_height="40.0sp" android:text="@string/retry" />
+        </LinearLayout>
+    </FrameLayout>
+    <LinearLayout android:orientation="horizontal" android:background="@color/blueGray" android:layout_width="fill_parent" android:layout_height="@dimen/y150">
+        <LinearLayout android:gravity="center" android:id="@id/activity_shop_pre" android:background="@drawable/list_item_selector" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" android:onClick="shop_pre">
+            <ImageView android:background="@mipmap/shop_pre" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/activity_shop_next" android:background="@drawable/list_item_selector" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" android:onClick="shop_next">
+            <ImageView android:background="@mipmap/shop_next" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/activity_shop_refresh" android:background="@drawable/list_item_selector" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" android:onClick="shop_refresh">
+            <ImageView android:background="@mipmap/shop_refresh" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:id="@id/activity_shop_exit" android:background="@drawable/list_item_selector" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" android:onClick="shop_exit">
+            <ImageView android:background="@mipmap/shop_exit" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

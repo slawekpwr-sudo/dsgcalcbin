@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="device_menu_list">
+        <item>刷新</item>
+        <item>添加权限</item>
+    </string-array>
+    <string-array name="encryption">
+        <item>WPA_WPA2</item>
+        <item>WEP</item>
+        <item>OPEN</item>
+    </string-array>
+    <string-array name="faq_language_list">
+        <item>中文</item>
+        <item>英文</item>
+    </string-array>
+    <string-array name="hex_fill_type_list">
+        <item>循环填充</item>
+        <item>文件填充</item>
+    </string-array>
+    <string-array name="languageList">
+        <item>中文</item>
+        <item>English</item>
+    </string-array>
+    <string-array name="languageListDesc">
+        <item>支持所有版本</item>
+        <item>仅支持国际版</item>
+    </string-array>
+    <string-array name="manage_group_member_menu_list">
+        <item>查看信息</item>
+        <item>设为群主</item>
+        <item>联系Ta</item>
+        <item>禁言</item>
+        <item>取消禁言</item>
+        <item>禁闭</item>
+        <item>取消禁闭</item>
+        <item>移除成员</item>
+    </string-array>
+    <string-array name="photo_menu_list">
+        <item>相册</item>
+        <item>相机</item>
+    </string-array>
+    <string-array name="serverList">
+        <item>阿里云</item>
+        <item>Develop</item>
+    </string-array>
+    <string-array name="trans_support_languages_des">
+        <item>中文(Chinese)</item>
+        <item>英文(English)</item>
+        <item>日文(Japanese)</item>
+        <item>韩文(Korean)</item>
+        <item>法文(French)</item>
+        <item>俄文(Russian)</item>
+        <item>葡萄牙文(Portuguese)</item>
+        <item>西班牙文(Spanish)</item>
+        <item>越南语(Vietnamese)</item>
+    </string-array>
+    <string-array name="trans_support_languages_src">
+        <item>自动(Auto)</item>
+        <item>中文(Chinese)</item>
+        <item>英文(English)</item>
+        <item>日文(Japanese)</item>
+        <item>韩文(Korean)</item>
+        <item>法文(French)</item>
+        <item>俄文(Russian)</item>
+        <item>葡萄牙文(Portuguese)</item>
+        <item>西班牙文(Spanish)</item>
+        <item>越南语(Vietnamese)</item>
+    </string-array>
+    <string-array name="user_file_menu_list">
+        <item>所有文件</item>
+        <item>连接 PC</item>
+    </string-array>
+</resources>

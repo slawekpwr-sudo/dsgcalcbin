@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/item_text_size" android:textColor="#ff333333" android:gravity="center" android:id="@id/titleTv" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:text="@string/nickName" />
+    <EditText android:textSize="@dimen/item_text_size" android:textColor="#ff333333" android:id="@id/nick_name_et" android:background="@drawable/edit_text_bg" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="@dimen/y120" android:layout_marginLeft="5.0dip" android:layout_marginRight="5.0dip" />
+    <View android:background="#ffdddddf" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="@dimen/y30" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/y120">
+        <TextView android:textSize="@dimen/item_text_size" android:textColor="#ff333333" android:gravity="center" android:id="@id/cancle_tv" android:background="#fff4f4f4" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/cancel" android:layout_weight="1.0" />
+        <View android:background="#ffdddddf" android:layout_width="1.0dip" android:layout_height="fill_parent" />
+        <TextView android:textSize="@dimen/item_text_size" android:textColor="#ff157efb" android:gravity="center" android:id="@id/submit_tv" android:background="#fff4f4f4" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/sure" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

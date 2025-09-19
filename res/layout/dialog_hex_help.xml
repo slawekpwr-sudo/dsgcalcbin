@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/setting_title_tx" android:textColor="#ff588cd2" android:gravity="center_vertical" android:id="@id/title_tv" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:text="@string/helpInstructions" android:layout_alignParentTop="true" />
+    <View android:id="@id/line" android:background="#ff588cd2" android:layout_width="fill_parent" android:layout_height="@dimen/y2" android:layout_alignBottom="@id/title_tv" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/bottom" android:background="#ff477cb3" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:layout_alignParentBottom="true">
+        <TextView android:textSize="16.0sp" android:textColor="#ffffffff" android:gravity="center" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/selectDeviceVoltage" android:layout_marginStart="5.0dip" android:layout_marginEnd="2.0dip" />
+        <RadioGroup android:orientation="horizontal" android:id="@id/radioGropu" android:background="#ff477cb3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="2.0">
+            <RadioButton android:textSize="16.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/radioButton3_3" android:layout_width="wrap_content" android:layout_height="50.0dip" android:checked="true" android:text="OBP-3.3V" />
+            <RadioButton android:textSize="16.0sp" android:textColor="#ffffffff" android:id="@id/radioButton5_0" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="OBP-5V" />
+            <RadioButton android:textSize="16.0sp" android:textColor="#ffffffff" android:id="@id/radioButton12" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="ICP-12V" />
+        </RadioGroup>
+        <View android:background="#ffffffff" android:layout_width="@dimen/x2" android:layout_height="fill_parent" android:layout_marginTop="@dimen/y50" android:layout_marginBottom="@dimen/y50" />
+        <Button android:textSize="@dimen/setting_title_tx" android:textColor="#ffffffff" android:id="@id/continue_bt" android:background="#ff477cb3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/sure" android:layout_weight="3.5" />
+        <View android:background="#ffffffff" android:layout_width="@dimen/x2" android:layout_height="fill_parent" android:layout_marginTop="@dimen/y50" android:layout_marginBottom="@dimen/y50" />
+        <Button android:textSize="@dimen/setting_title_tx" android:textColor="#ffffffff" android:id="@id/cancle_bt" android:background="#ff477cb3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/quitetemp" android:layout_weight="3.5" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/setting_title_tx" android:textColor="#ff222222" android:gravity="center" android:id="@id/tip_tv" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/line" />
+    <FrameLayout android:id="@id/center" android:paddingBottom="@dimen/y20" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/bottom" android:layout_below="@id/tip_tv" android:layout_alignParentStart="true">
+        <ImageView android:id="@id/img" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/x130" android:layout_marginRight="@dimen/x130" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/last_img" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:src="@mipmap/last" />
+        <ImageView android:layout_gravity="right|center" android:id="@id/next_img" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:src="@mipmap/next" />
+        <TextView android:textSize="@dimen/setting_title_tx" android:textColor="#ff222222" android:gravity="center" android:layout_gravity="center" android:id="@id/desc_tv" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/x120" android:layout_marginEnd="@dimen/x120" />
+    </FrameLayout>
+</RelativeLayout>

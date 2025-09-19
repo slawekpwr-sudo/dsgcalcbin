@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/setting_title_tx" android:textColor="#ff588cd2" android:gravity="center_vertical" android:id="@id/title_tv" android:paddingLeft="@dimen/x20" android:layout_width="fill_parent" android:layout_height="@dimen/y160" android:text="@string/selectTime" />
+    <View android:background="#ff588cd2" android:layout_width="fill_parent" android:layout_height="@dimen/y2" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/setting_title_tx" android:textColor="@color/textViewColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/startTime" />
+        <com.yanhua.femv2.ui.wheelview.LoopView android:textColor="@color/textViewColor" android:layout_gravity="center" android:id="@id/start_h" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x10" android:layout_marginRight="@dimen/x80" />
+        <com.yanhua.femv2.ui.wheelview.LoopView android:textColor="@color/textViewColor" android:layout_gravity="center" android:id="@id/start_m" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x10" android:layout_marginRight="@dimen/x80" />
+        <TextView android:textSize="@dimen/setting_title_tx" android:textColor="@color/textViewColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/overTime" />
+        <com.yanhua.femv2.ui.wheelview.LoopView android:textColor="@color/textViewColor" android:layout_gravity="center" android:id="@id/over_h" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x10" android:layout_marginRight="@dimen/x80" />
+        <com.yanhua.femv2.ui.wheelview.LoopView android:textColor="@color/textViewColor" android:layout_gravity="center" android:id="@id/over_m" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x10" android:layout_marginRight="@dimen/x80" />
+    </LinearLayout>
+    <View android:background="@color/textViewColor" android:layout_width="fill_parent" android:layout_height="@dimen/y1" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="@dimen/y160">
+        <Button android:textSize="@dimen/setting_title_tx" android:textColor="#ffffffff" android:gravity="center" android:id="@id/submit_tv" android:background="#ff477cb3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/sure" android:layout_weight="1.0" />
+        <View android:background="@color/textViewColor" android:layout_width="@dimen/x1" android:layout_height="fill_parent" />
+        <Button android:textSize="@dimen/setting_title_tx" android:textColor="#ffffffff" android:gravity="center" android:id="@id/cancel_tv" android:background="#ff477cb3" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/cancel" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>
